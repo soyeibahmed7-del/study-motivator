@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T01:56:04.679047+00:00",
+ "generated_at": "2026-11-30T16:50:11.626176+00:00",
  "sources": [
   {
    "id": "nctb",
-   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — r.jina.ai দিয়ে আনা",
+   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://nctb.gov.bd/",
    "status": "ok",
@@ -14,8 +14,18 @@
      "match": "strong"
     },
     {
-     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
-     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬ সাধারণ",
+     "url": "https://nctb.gov.bd/pages/notices/২০২৬-সালের-শিক্ষাবর্ষের-উচ্চ-মাধ্যমিক-ও-সমমান-শ্রেণীর-জন্য-নির্ধারিত-পাঠ্যসূচি-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
+    },
+    {
+     "title": "২০২৬-২০২৭ শিক্ষাবর্ষের একাদশ-দ্বাদশ শ্রেণির পাঠ্যপুস্তকসমূহে এনসিটিবি'র জলছাপযুক্ত নিরাপত্তা কাগজসহ মুদ্রণ ও বাঁধাই করে বাজারজাত নিশ্চিত করা সংক্রান্ত গণবিজ্ঞপ্তি।[2883] ২৪-০৯-২০২৬ সাধারণ",
+     "url": "https://nctb.gov.bd/pages/notices/গণবিজ্ঞপ্তি-2883-yivprg-6abdcf4082c5c3ca73ec8150",
+     "match": "strong"
+    },
+    {
+     "title": "উচ্চ মাধ্যমিক",
+     "url": "https://nctb.gov.bd/site/files/e977a7e5-be01-4c42-99ac-bc966d334ae7/-",
      "match": "strong"
     },
     {
@@ -46,16 +56,6 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
-     "match": "related"
-    },
-    {
-     "title": "সকল নোটিশ দেখুন",
-     "url": "https://nctb.gov.bd/pages/notices",
-     "match": "related"
-    },
-    {
-     "title": "টেন্ডার নোটিশ",
-     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -151,9 +151,45 @@
    "status": "ok",
    "items": [
     {
-     "title": "শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার আসবে ২০২৮ সালে: মাহদী আমিন - www.news24bd.tv",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5U1dRekdNNHZ4WGJ5SkViRkF2TWpYenFOOS1pMmpDUUFvTDlqYVJxZXBhNFN4SWFKMWZ4bFd0UndZcG9vS3Z1YUJkVHVxNDA?oc=5",
-     "date": "2026-11-29T16:01:04+00:00",
+     "title": "এইচএসসি সাপ্লিমেন্টারি: পরীক্ষাকেন্দ্রের ২০০ গজের মধ্যে প্রবেশ নিষিদ্ধ - bd-pratidin.com",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iWV9BUC1NeGttX1FpUjBpd05EaThoN3lpLXloLUVtVU91aVh1VS1wTGxOMXpSc1hzZm5aQVA0WnRBX2Q4Zklxek5pcmJMOU5XYnVCUmstNmw1a09EOWU0dEpWZUJnMnc?oc=5",
+     "date": "2026-11-30T13:52:50+00:00",
+     "source": "bd-pratidin.com"
+    },
+    {
+     "title": "সাড়ে তিনলাখের বেশি শিক্ষার্থীর এইচএসসি সাপ্লিমেন্টারি পরীক্ষা শুরু কাল - Dainik Shiksha",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmo5NXY3aldOUlRTY3o4UXE5czZqV2ZzdWF2cHRjMGk5cHpmYTI4ekRtc1pHaGlSRXlFUmZ0Si1OUmIwSXgzZWFZWDktRm1PWWRaQjZwd0R2S1l4blVEa1J5bFBnRlNrYWk4R0hvSjBzdlpNMjJiU210aW9iMklxZHZDSzZwc2JfRGI2ZUx2MW1JWjhYbHVxdHllR1o5dWZkVzRaRTNfb1Byc0F1bFlWbm1BbER5dw?oc=5",
+     "date": "2026-11-30T09:22:24+00:00",
+     "source": "Dainik Shiksha"
+    },
+    {
+     "title": "২০২৮ শিক্ষাবর্ষে শিক্ষাক্রমে বড় ধরনের সংস্কার আসছে: মাহদী আমিন - Dainik Shiksha",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWlRXbTNfM1Q1cWtDeXdBdTlzaWtEWHUxTzZkZkwxS3U0R3FDVGY4SVlRQ2ZMV3o3Rnlpd3RQSHN0ZWx0UVhMQnFRTmJfQzE2TFJwVXc0eDc0dkVjTGJ5d1RuQjZ2Qk11NEQwUldTSEV0emw1UkpvaEhkcm9FcFNKMkFhaGhGTHEzR1NQa0szSHBWbWwwSWlYRmtEcEpCSklkSUdWREk0RHRZcC14eUxfcDM0R3pibWdu?oc=5",
+     "date": "2026-11-30T07:41:33+00:00",
+     "source": "Dainik Shiksha"
+    },
+    {
+     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে: মাহদী আমিন - প্রথম আলো",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wUFp0Tkp2ZjBRMXAzM2ZRdTEwZmN3bk04QWY0MmttUHBoTkxWZVRqMkduOFBXWDFIbGFpbGtfNUowUlJwY1Mxa1hqVy04Ui1SNGhad0drUXdEWWfSAWhBVV95cUxQX2liWXRmeUpjcW42ckowSU5iOVhHU3NvTG02Z1ZieURDd2ZNd1p6MXlCcVVCVUYwekFWSmJvdmpGQWZHV3hPazZRaFEtQ1hTZ3hsNFo1UWxlMHcyYUZLMnVSTFA4TEJXTw?oc=5",
+     "date": "2026-11-30T07:14:50+00:00",
+     "source": "প্রথম আলো"
+    },
+    {
+     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে: মাহদী আমিন - itvbd",
+     "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQMnRtVTd5dU41UUFkTExpWHAybjA5YXZEejczdUJUTTA1QmNOakljaXlWOC1NR094MUFSQlFkcmRteWtCeGJUa2FWd2lNZU14VVJnaExJQXVjLVBEMWhpaXpIeldWVXYtUHE4U2wtcjltR05aM1g5ZzhWS20ya0J5cWUwenFNVjVVNGtJamRLNUFxbklmOFV3VWtHVk9MdC1JSW03RTI3S0hnVWZNQXFmVFpjTjJJSGlYcGE3OTVTX09rQ3NzT0Y2cm1tR3BBeVpaQXNnWnYzNGt5WEo5MDNFeGlaTWszSWJzY1RrVkFwb291aE1NYk9vWmF1TUNySDhqWVpZRTRLa29KWmlsaHlya01yRlNjakFGTUhXMzF4T2JqMlhtak92eTQyaWFEWm1fTmpBalFKVjRzT0VHYUlzNWotbV9jYTB4S2JGMldSQWdTMmZSQk9kM3NaWnlVMXBuWFlYZVljX2tzRm9VQ2dUeDhZdC03YkNBOVNmZldnU0syWnFFMDh5aUdHSUJXbk02aVZuUFlkQmRWVm5HY1NDcGY4Mm9hMWlZTk42TjI0N3FQZ0NyQUxNMDRZdUcxUURDOHJwZkt0RGMwQkpyZk5hZF9QYW9JVHZfZy1UZlVqNmtZVnh1REJxRGpBb0dpY28zU0dJb2IwU290VnMtRDg0Ml84Q1d1RWhoOHpXVERmNmFpVVA0eFlUdlRSZ09DYzZobXl6WjVuSHpLSEd5WkdNd0Q0WlN6MUd0a2ppOWtDT09ld1RDSkJFTkE2TXRhdGZKVFFPM3J2b9IB1wRBVV95cUxQMnRtVTd5dU41UUFkTExpWHAybjA5YXZEejczdUJUTTA1QmNOakljaXlWOC1NR094MUFSQlFkcmRteWtCeGJUa2FWd2lNZU14VVJnaExJQXVjLVBEMWhpaXpIeldWVXYtUHE4U2wtcjltR05aM1g5ZzhWS20ya0J5cWUwenFNVjVVNGtJamRLNUFxbklmOFV3VWtHVk9MdC1JSW03RTI3S0hnVWZNQXFmVFpjTjJJSGlYcGE3OTVTX09rQ3NzT0Y2cm1tR3BBeVpaQXNnWnYzNGt5WEo5MDNFeGlaTWszSWJzY1RrVkFwb291aE1NYk9vWmF1TUNySDhqWVpZRTRLa29KWmlsaHlya01yRlNjakFGTUhXMzF4T2JqMlhtak92eTQyaWFEWm1fTmpBalFKVjRzT0VHYUlzNWotbV9jYTB4S2JGMldSQWdTMmZSQk9kM3NaWnlVMXBuWFlYZVljX2tzRm9VQ2dUeDhZdC03YkNBOVNmZldnU0syWnFFMDh5aUdHSUJXbk02aVZuUFlkQmRWVm5HY1NDcGY4Mm9hMWlZTk42TjI0N3FQZ0NyQUxNMDRZdUcxUURDOHJwZkt0RGMwQkpyZk5hZF9QYW9JVHZfZy1UZlVqNmtZVnh1REJxRGpBb0dpY28zU0dJb2IwU290VnMtRDg0Ml84Q1d1RWhoOHpXVERmNmFpVVA0eFlUdlRSZ09DYzZobXl6WjVuSHpLSEd5WkdNd0Q0WlN6MUd0a2ppOWtDT09ld1RDSkJFTkE2TXRhdGZKVFFPM3J2bw?oc=5",
+     "date": "2026-11-30T02:49:17+00:00",
+     "source": "itvbd"
+    },
+    {
+     "title": "এইচএসসিতে পাসের হার ১০ শতাংশের নিচে, ২২ প্রতিষ্ঠানপ্রধানকে তলব বোর্ডের - শিক্ষাবার্তা ডট কম",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95VjY2Vkxnc3dGOVZ3Tlk5czF2YXNRTHBwYVNYaG5fYndKaGlDajgxcFhodDVDTjVFR3hRN0xwbUN5T3RnaFk4?oc=5",
+     "date": "2026-11-29T18:46:14+00:00",
+     "source": "শিক্ষাবার্তা ডট কম"
+    },
+    {
+     "title": "এইচএসসিতে পাসের হার ১০ শতাংশের নিচে, ২২ প্রতিষ্ঠানপ্রধানকে তলব - www.news24bd.tv",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2dHlCR1FEY1JvNVZtbVoycVA5cEtCcFR1V01qQzdOeFhUdjFCYXBVS1JJNGV4OU91UVVSdHd3a2VzVXpDRS1ZV2FoeEhmbkk?oc=5",
+     "date": "2026-11-29T16:49:56+00:00",
      "source": "www.news24bd.tv"
     },
     {
@@ -161,12 +197,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81ZjRNa1czUVdzQ3dNcXVvd3FTWXBtRG5iQ1piTW1TdFZXOXF4bmlzMmprQS1YbHR5bHgwZWNWcVhpdHZodUNoYThn?oc=5",
      "date": "2026-11-29T15:49:04+00:00",
      "source": "dbcnews.tv"
-    },
-    {
-     "title": "জানুয়ারির আগেই বই পাবে শিক্ষার্থীরা, ২০২৮ শিক্ষাক্রমে বিস্তৃত সংস্কার - Orthosongbad",
-     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOOFNDOHhfNUN3dFRuRFNiTFFTR2xOTVRwWlZQUmFwMXoyckN1aDJ2cFQ1SnZudHpRZmVnOHlHSDVxcWRVdFV4WndGNWVSRS1uWlhKWTJrOHRlSzNRQ19nVlhQZ3pOVWE4SG5wTHVubXZQMGdHbWI2QXlSUU1mMFBTaDRhaUZYSjFrd1ZrbUZMYW02dEZGMlVPM0VNZHQ1aEgybWdKNUR4WXphZ2dFRWxCanVzTUJfWEl2VVRKX0hkOFpiQllGdTJlOUYzMGVPbjRqQlBydjFJYU5rdkpSY0F1MUVDLVdSQ1VfVmh1NnJGQWlsR0YybHI2UnVwUllCeDlKZU1qUVRWZjItLVlfRzRvQnEwb3RoS0k4eUVnS0E0Slg1cXQ0UzdVUnRPaHc1TVBsalZJRURlZldYaWFmOW03WmhGSzZtTnVVRjduV0pHRdIBzwJBVV95cUxOOFNDOHhfNUN3dFRuRFNiTFFTR2xOTVRwWlZQUmFwMXoyckN1aDJ2cFQ1SnZudHpRZmVnOHlHSDVxcWRVdFV4WndGNWVSRS1uWlhKWTJrOHRlSzNRQ19nVlhQZ3pOVWE4SG5wTHVubXZQMGdHbWI2QXlSUU1mMFBTaDRhaUZYSjFrd1ZrbUZMYW02dEZGMlVPM0VNZHQ1aEgybWdKNUR4WXphZ2dFRWxCanVzTUJfWEl2VVRKX0hkOFpiQllGdTJlOUYzMGVPbjRqQlBydjFJYU5rdkpSY0F1MUVDLVdSQ1VfVmh1NnJGQWlsR0YybHI2UnVwUllCeDlKZU1qUVRWZjItLVlfRzRvQnEwb3RoS0k4eUVnS0E0Slg1cXQ0UzdVUnRPaHc1TVBsalZJRURlZldYaWFmOW03WmhGSzZtTnVVRjduV0pHRQ?oc=5",
-     "date": "2026-11-29T15:24:54+00:00",
-     "source": "Orthosongbad"
     },
     {
      "title": "অ্যাশেনব্রেনারের চিঠিতে ২০২৮ সালে সুপারইন্টেলিজেন্স - Dinajpur TV",
@@ -181,46 +211,16 @@
      "source": "Dainik Shiksha"
     },
     {
+     "title": "গোপালগঞ্জের এইচএসসি সাপ্লিমেন্টারি পরীক্ষা হবে মাদারীপুর-ফরিদপুরে - dhakapost.com",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4aEFwU2xSeVk4ZVBiN2ppRnBSWjUyTWdPcmtEZ2xLSHQwM1FmallXcU5QS19iVDc3Ukd6Z1BpR01id2tyc2FXS0FwY0dtbU11WnN4Wg?oc=5",
+     "date": "2026-11-29T11:49:37+00:00",
+     "source": "dhakapost.com"
+    },
+    {
      "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন হবে: মাহদী আমিন - Dinajpur TV",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wbVJmaWdORU1XRmJGVlJKV192aU9tZmtNREY2QUVGZ3g2SkhSM1NqRWpKbDVvSVlFbDdNaTA4TWlEQ3ctV21vWlZfbVVhRmJKaEk5MA?oc=5",
      "date": "2026-11-29T10:22:36+00:00",
      "source": "Dinajpur TV"
-    },
-    {
-     "title": "১ থেকে ১০ শতাংশ পাস: প্রতিষ্ঠান প্রধানদের শিক্ষা বোর্ডের তলব, শোকজ - Dainik Shiksha",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkcXUxRS1pUERQNUVfYUxaRl9KVjdZU3VKWWhJaFVwb2ZHWEdjTk1JMHlQeHd3ajE4eVNWSkZ4aVBVRGFFT254QUtMeVRaNFk2WDloWkt6ZGxoSzQ?oc=5",
-     "date": "2026-11-29T09:20:24+00:00",
-     "source": "Dainik Shiksha"
-    },
-    {
-     "title": "SSC-2027: অনিয়মিত পরীক্ষার্থীদের ফরম পূরণে জটিলতা, সমাধান জানাল শিক্ষা বোর্ড - Dainik Shiksha",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkR5OC1VZlZOaGNMRWlwSGlTMThWbWxCS05jVS1qVjU5dzNkUXlTM1NWQlJaWi1qVGhNbGUtbG5NSmlSUGVWWU1UcXFvRjJNT0hMdFZwWEZvLW1aSVhDUzJaRl84MVBIYWZGdUg2U1M1QzRoTHRxZW1ua3RoejFqMHR1Z0lGVVgtM2VtNGl4T05oRWIzdjdqVGtpWC05TXdNR2R0MkJHaGlhQjRsckZOUDVPS0ZMeER0TzctRlVxdHgzc2MtMTZ2dXdsWVpNMHNRMjJVYm5WWVlFVXc?oc=5",
-     "date": "2026-11-29T08:25:37+00:00",
-     "source": "Dainik Shiksha"
-    },
-    {
-     "title": "২০২৮ পর্যন্ত ব্রুনো ফার্নান্দেসের চুক্তি বাড়াল ইউনাইটেড - Dinajpur TV",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1scWx6T2NhenB6ZDhUSkJNdG1KTXk4LVJXT3pCak55c1RLS1hFOHVWajg2TDdVTkxMdV9JT21LYU9HQWU1RHFFU3pqdEdrUFZl?oc=5",
-     "date": "2026-11-28T14:16:29+00:00",
-     "source": "Dinajpur TV"
-    },
-    {
-     "title": "চাকরি দিচ্ছে বাংলাদেশ সেনাবাহিনী, এসএসসি পাসেও আবেদনের সুযোগ - কালের কণ্ঠ",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyU3NLTUZzbmM3ZEFtY1dmZFA4Qmhuc0x0OTJvUV9WRHBqSmpyTGdSMjRrTW9MdFhSRkVWeldVblVrbVl2bGk4Y0lhd1NTZWxrbjRRelVUTVNGQ21FaDY3amY3T1VyOVhKU2c?oc=5",
-     "date": "2026-11-27T21:39:39+00:00",
-     "source": "কালের কণ্ঠ"
-    },
-    {
-     "title": "এমবিবিএস–ডেন্টালে ভর্তিতে আবেদন শুরু, যেভাবে আবেদন করবেন - প্রথম আলো",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tN0w2T0IwemZvMWFFOUd4TnVYbDhNeDRwSFREWFR2elpiNXlCX2lDNmdEdU56SHZZOFYtUmYyRkNRbEx4UUhWc3BUM25jbkFWdWlRdGdZbmt1LXFTMjg5S2tCeWxzNkVB0gF2QVVfeXFMUGV2TEpkZHctUjV5eU5ibTJncFN3N2c1LTdxekRFWXk1dVpFS3k3cE9pNzEyeUdtbEUyWlBCZEJoM2VFUkg2aWxwOU1IOTRqdVlwQ3hab0V1aG80SjVFaUNhckpsaWUySXQ3VklqaEhCbWhudjFOQQ?oc=5",
-     "date": "2026-11-26T06:20:22+00:00",
-     "source": "প্রথম আলো"
-    },
-    {
-     "title": "মেডিক্যাল-ডেন্টালে ভর্তি বিজ্ঞপ্তি প্রকাশ, আজ থেকেই আবেদন শুরু - শিক্ষক বাতায়ন",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMGotejE3VlZtX0lVdEd5LWN0NFdWNkhMOTVCaWtyYTh4VXB2cElUTVpGM0xFZDc2N20zWVBsVGtCeklqU1VJbEtLRjZqWVBhWlplcUxKUzNYUW8?oc=5",
-     "date": "2026-11-25T04:41:00+00:00",
-     "source": "শিক্ষক বাতায়ন"
     }
    ]
   },
