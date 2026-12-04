@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:44:42.577464+00:00",
+ "generated_at": "2026-12-04T19:00:09.657300+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -157,18 +157,6 @@
      "source": "EyeNews.news"
     },
     {
-     "title": "এসএসসির ৩০০ উত্তরপত্রের সব কটির ভুল মূল্যায়ন, পরীক্ষককে শোকজ - প্রথম আলো",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZNFltYlk4NTZEN1JUejJrWGFxLUJTNDVPQXp5NGFyWDRLbVB4dFhPaUk1bGxwRTZnTmxXN3JfQy1BdkNNamZvZzBleC1ZVDZhRE1iQVMxanVRS3pPd015MzZsWmEya1ZFVG9V0gF4QVVfeXFMT09sOHNzWG5RMHd4R2JUV3h1MjVHa1NWa1gyVk1ESWV6N01JV1RKNDIycFJkSXFuWTZvUjh2dWFkVXlCZndxbnVZQUdoS29DQVlOZFlWT0hPLXpOT19rYXp3QmhnMW51bGUzUUExX0JXMzVXNmFGVGdn?oc=5",
-     "date": "2026-12-02T09:32:46+00:00",
-     "source": "প্রথম আলো"
-    },
-    {
-     "title": "পরীক্ষাকেন্দ্রে ঢুকে শিক্ষার্থীদের উত্তর লিখে দেওয়ার অভিযোগ শিক্ষকের বিরুদ্ধে - Dainik Shiksha",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmE0NFpCOW9RMG4ySDJqQ2k1XzZtYUlVbUhHbTE3N2pVMHJiRVhtdXNJaUh4SUkyZ1VsSFY0OEt4VWVnYnhCZFJJcFFac3JraWhNd1RfdDIyMjhJcUl0YzB2VWM1TVFDVExzYkVWZFpxenN1ejVlOFRFd1VPdkp2Q0xDY2hFOGx6TDAtbE1oZjFNOVE5SkdoRUkwN3dqamJ1ZmU4OXFjNVJJM3ctRGRmLUwtSGg?oc=5",
-     "date": "2026-12-02T08:22:48+00:00",
-     "source": "Dainik Shiksha"
-    },
-    {
      "title": "এমবিবিএস–বিডিএসে ভর্তিতে আবেদন শেষ কাল - প্রথম আলো",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa19YNkd3al8zN2NGd2UyWUN0LTAzekFsbTVXOHNhN1I4NGx1V3NXbE1LdXVRTnZwcTR4MVFFSTFkb3VGcVJWLU9mTkFvZ2RCR2VCaURTaDZGbzZEM3A2czJJRGZIcFdX0gF2QVVfeXFMTU5BbHl0NGlrMHFTZlJfcFdHN3VMc2tUS0c4Rzh2bnppZWtVMktoSGhSckptR091TTJPVFNiSUR1Q1hVdkg3QVBFUXV1aDZsN0d3WDlYUkt5NHE0amZNZzdlVDNuZkgxNjhHSjdyT2luQ0NEbEZOZw?oc=5",
      "date": "2026-12-02T07:26:49+00:00",
@@ -179,12 +167,6 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmJhR0Z2VFhMem53bXM5cW1CczFRY3NxTDI0dGJRVFlQUTJWQS1jNDcwVk9VanNfNFhsYTc0UnUyRW5YZU5KLUxuNW5YS1BkOHhLN0JjaDVuZ1JpVnd2Y3ZPcThwWXFOWGVJRzJfOVVBM1RyTENNdmNGek1uVGhHaUpFZzRUNW5qQVFvZ0xhTWsxZ2dFTy1tR283V1BSSnhyaXFPRnVhT3FwY0VwRHU2aU5fX2FIZzRDdXJjeklTVGdNNE9l?oc=5",
      "date": "2026-12-01T04:24:30+00:00",
      "source": "স্টার নিউজ"
-    },
-    {
-     "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষা শুরু আজ - Daily Observer",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wTU0zd3hMamY1emZ5YkZrampHRmN4NHk0UHBxaWdVQmY4MkZ5NnJyY28tYXE1cElRX1VMc1JfSkxfaTdrSjBSeG5GbG83dw?oc=5",
-     "date": "2026-12-01T02:10:00+00:00",
-     "source": "Daily Observer"
     },
     {
      "title": "এইচএসসিতে সম্পূরক পরীক্ষায় বসছেন সাড়ে ৩ লাখের বেশি পরীক্ষার্থী - প্রথম আলো",
@@ -199,28 +181,46 @@
      "source": "প্রথম আলো"
     },
     {
-     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে : মাহদী আমিন | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YU1hRQkd1LUcwMVdaOVNDVndlMDVaTGl2WWJCLXh0M2ZaRnlKYVhSbl9vVHpmM3dsYU9VRjN0MUU5dFBFMnlGZkdEM241ZFNiNG5TS1VYMG5yck5S?oc=5",
-     "date": "2026-11-29T15:17:00+00:00",
-     "source": "Bangladesh Sangbad Sangstha (BSS)"
+     "title": "বাকশিল্পাঙ্গনের নতুন সভাপতি হাসিব বিল্লাহ, সাধারণ সম্পাদক নূৎফা - Amar Desh",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQjJRVWp3ZWRiN0dlODFNMDNTd1BkdGVJbjVWalQtbV91Uks1MWQ1aFpndDZjeVA1ZmVGcU1YaWhpeEMwT2FscWJYN0JoRnZodGk2UUNnY3JEZ0VkZnpV0gFkQVVfeXFMTVFwY0J5dV9RV2NubV9xOGNFNXNFdWc5TzJYdVBudkt2V0ZxemljeVhmc2ZjcTdXQ2IxendQMDlzd1FwZHVZajk1UjdTdmFWclM0UkJXTXhGSEZuT2twWmlhSHljVA?oc=5",
+     "date": "2026-11-21T08:00:00+00:00",
+     "source": "Amar Desh"
     },
     {
-     "title": "চাকরি দিচ্ছে বাংলাদেশ সেনাবাহিনী, এসএসসি পাসেও আবেদনের সুযোগ - কালের কণ্ঠ",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyU3NLTUZzbmM3ZEFtY1dmZFA4Qmhuc0x0OTJvUV9WRHBqSmpyTGdSMjRrTW9MdFhSRkVWeldVblVrbVl2bGk4Y0lhd1NTZWxrbjRRelVUTVNGQ21FaDY3amY3T1VyOVhKU2c?oc=5",
-     "date": "2026-11-27T09:38:54+00:00",
+     "title": "এইচএসসির খাতা পুনর্নিরীক্ষণে পরীক্ষকদের জন্য নির্দেশনা - কালের কণ্ঠ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tUFVNWFFCZ3RPSm9hNThPY2hiRk5zZXhQWGZLVTRNc3k3TzlvYnQ4R3V1UVc5MlQyNDFOOTItWldlYkFCVW1mb0dBczBLNTV0SkVmQkxVVU9ZMEs1LUFGMUFpejRfa3ZRekkwNFpycDlfcUcyOWc?oc=5",
+     "date": "2026-11-11T08:00:00+00:00",
      "source": "কালের কণ্ঠ"
     },
     {
-     "title": "Rajshahi Board holds views-exchange on HSC supplementary exams ​ - dailycountrytodaybd.com",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGJDTnQwcVZ3c05PRDVrZGVPSVFrcmJwcm82TmtZcXZUd3A1Y0N0OG1pSWZ2Um1NZ0xpT3NVbVFmdi1TRThTOEhzLV9MRTB2Umw1X2czRER0SXY0WG41Wlhxd0o2SjF0Q0pnSUpBeWdGSkQ1Q3FBdmluOGVva3d4STZtSW9oM0NVT1QxbDA0VmNBYVFBdVVZZnhpRmR4aVBhdTVBTjl2d0hZaEQ0cmlR?oc=5",
-     "date": "2026-11-26T16:36:12+00:00",
-     "source": "dailycountrytodaybd.com"
+     "title": "জবিতে ভর্তি আবেদনের সুযোগ পাবেন এইচএসসিতে ফেল করা শিক্ষার্থীরাও - dhakapost.com",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmcUNIdUhpZmVrb0VHN2tJR0pKSDZUNUstYnFUaDlvcUFMajdrZjNmZGRDdnZQWlo2SUduQVJfRFgxeHNpQVYzVlhJX1VGSzJl?oc=5",
+     "date": "2026-11-11T08:00:00+00:00",
+     "source": "dhakapost.com"
     },
     {
-     "title": "মেডিক্যাল-ডেন্টালে ভর্তি বিজ্ঞপ্তি প্রকাশ, আজ থেকেই আবেদন শুরু - শিক্ষক বাতায়ন",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMGotejE3VlZtX0lVdEd5LWN0NFdWNkhMOTVCaWtyYTh4VXB2cElUTVpGM0xFZDc2N20zWVBsVGtCeklqU1VJbEtLRjZqWVBhWlplcUxKUzNYUW8?oc=5",
-     "date": "2026-11-25T04:41:00+00:00",
-     "source": "শিক্ষক বাতায়ন"
+     "title": "চেন্নাইয়ের হাসি এখন আবার অস্ট্রেলিয়ার - bdnews24.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82Y2tsSmYxQXVzNHg0bHFvZDI1V25URHkxenR0TDgyVUNSemdvTDhMTTRmaUUzUWVfSHoxN0dwcmRUVFJfcF9WNG9EaVU4djdvOHhmUEthREstZw?oc=5",
+     "date": "2026-11-06T08:00:00+00:00",
+     "source": "bdnews24.com"
+    },
+    {
+     "title": "এইচএসসির পুনঃপরীক্ষা ও ফল প্রকাশের সম্ভাব্য সময় নির্ধারণ - কালের কণ্ঠ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zSmE3eWtpeXNHOUlYeW5HVFkzSGE1TDlLZW14aXZwdWVXNlFxMUJUQTNoSTUxUDVyamNUSE80VUpkTFhFeUV6THU2aDMzNVJoaF9QVHk1QTQ1VzZXdWJUZXE4NFBFeGRGTzJ6dTJIYldXdS11bXc?oc=5",
+     "date": "2026-11-02T08:00:00+00:00",
+     "source": "কালের কণ্ঠ"
+    },
+    {
+     "title": "২৯ অক্টোবর এইচএসসির ফল প্রকাশের বিজ্ঞপ্তি ভুয়া - RTV News",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vaGk2emtWMEM0ejcxTGpwX2JEekgtU1A3R2pFWWtZMlo1cmh3a0ZtRngteG1ObVd0XzZlOWIzSnduSHp2NHBWeGhSNmRoUHRhWEVGSEhCWHA?oc=5",
+     "date": "2026-10-23T07:00:00+00:00",
+     "source": "RTV News"
+    },
+    {
+     "title": "এইচএসসি ও সমমানের ফল প্রকাশ হতে পারে ২৯ অক্টোবর - দৈনিক এদিন",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zY3hpNFRVcnUwMXpWZ1dsdEpjMmM3bFFrZzFwaThzYkZfVmFKdDZ3cjU2UFZEZWs3QmR2OXpZaUItY1VlcWh4eEtJR09MUQ?oc=5",
+     "date": "2026-10-21T07:00:00+00:00",
+     "source": "দৈনিক এদিন"
     }
    ]
   },
