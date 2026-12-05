@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:24:44.601002+00:00",
+ "generated_at": "2026-12-05T14:15:29.919768+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -62,10 +62,11 @@
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
+   "name": "Inter-Board (শিক্ষা বোর্ড)",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "ok",
+   "status": "error",
+   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
    "items": []
   },
   {
@@ -157,16 +158,16 @@
      "source": "EyeNews.news"
     },
     {
-     "title": "পরীক্ষাকেন্দ্রে ঢুকে শিক্ষার্থীদের উত্তর লিখে দেওয়ার অভিযোগ শিক্ষকের বিরুদ্ধে - Dainik Shiksha",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmE0NFpCOW9RMG4ySDJqQ2k1XzZtYUlVbUhHbTE3N2pVMHJiRVhtdXNJaUh4SUkyZ1VsSFY0OEt4VWVnYnhCZFJJcFFac3JraWhNd1RfdDIyMjhJcUl0YzB2VWM1TVFDVExzYkVWZFpxenN1ejVlOFRFd1VPdkp2Q0xDY2hFOGx6TDAtbE1oZjFNOVE5SkdoRUkwN3dqamJ1ZmU4OXFjNVJJM3ctRGRmLUwtSGg?oc=5",
-     "date": "2026-12-02T08:22:48+00:00",
-     "source": "Dainik Shiksha"
-    },
-    {
      "title": "এমবিবিএস–বিডিএসে ভর্তিতে আবেদন শেষ কাল - প্রথম আলো",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa19YNkd3al8zN2NGd2UyWUN0LTAzekFsbTVXOHNhN1I4NGx1V3NXbE1LdXVRTnZwcTR4MVFFSTFkb3VGcVJWLU9mTkFvZ2RCR2VCaURTaDZGbzZEM3A2czJJRGZIcFdX0gF2QVVfeXFMTU5BbHl0NGlrMHFTZlJfcFdHN3VMc2tUS0c4Rzh2bnppZWtVMktoSGhSckptR091TTJPVFNiSUR1Q1hVdkg3QVBFUXV1aDZsN0d3WDlYUkt5NHE0amZNZzdlVDNuZkgxNjhHSjdyT2luQ0NEbEZOZw?oc=5",
      "date": "2026-12-02T07:26:49+00:00",
      "source": "প্রথম আলো"
+    },
+    {
+     "title": "এসএসসি-এইচএসসিতে জিপিএ-৫ পেলেই মেধাবৃত্তি দেবে জেলা পরিষদ, আবেদন শুরু - The Daily Campus",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kMy1ib2FzUUtrMGdkVFYwMUFIZ0tybEpSOWlET2xDc045dFpHU2JJSWU3Q2pwTTQ2Z292NlJLcmx5dFh2V1hZcjFoUk1lWTF6WWVBNDJveTXSAV5BVV95cUxNeHlveDdHM2daNjAxNy1lN3MyLWJ0bnFqZ3IwQi1uZ1dSRUItVnJhcV9HamUxcUNRcmdjaDV5UE5jVnozTUY4ei1XMndaUkJQMHNyellVbnA4NG9uQXZn?oc=5",
+     "date": "2026-12-02T04:47:04+00:00",
+     "source": "The Daily Campus"
     },
     {
      "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষা শুরু, জেনে নিন জরুরি যোগাযোগ নম্বর - স্টার নিউজ",
@@ -187,16 +188,16 @@
      "source": "প্রথম আলো"
     },
     {
-     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে: মাহদী আমিন - প্রথম আলো",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wUFp0Tkp2ZjBRMXAzM2ZRdTEwZmN3bk04QWY0MmttUHBoTkxWZVRqMkduOFBXWDFIbGFpbGtfNUowUlJwY1Mxa1hqVy04Ui1SNGhad0drUXdEWWfSAWhBVV95cUxQX2liWXRmeUpjcW42ckowSU5iOVhHU3NvTG02Z1ZieURDd2ZNd1p6MXlCcVVCVUYwekFWSmJvdmpGQWZHV3hPazZRaFEtQ1hTZ3hsNFo1UWxlMHcyYUZLMnVSTFA4TEJXTw?oc=5",
-     "date": "2026-11-30T07:14:50+00:00",
-     "source": "প্রথম আলো"
-    },
-    {
      "title": "গোপালগঞ্জের এইচএসসি সম্পূরক পরীক্ষা সরিয়ে নেয়া হলো অন্য দুই জেলায় - bvnews24",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVeVBfYVFoV1FXeDVzZC1FRExwRDZNbmpseGtKRzE4THkxX1ZKWERna1g2YWxvTldQM0p5cFczV1hWYzUyRFBWVF9BVTJhcnU1RlVXT2c3aWo0Zw?oc=5",
      "date": "2026-11-29T19:35:53+00:00",
      "source": "bvnews24"
+    },
+    {
+     "title": "শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার আসবে ২০২৮ সালে: মাহদী আমিন - www.news24bd.tv",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5U1dRekdNNHZ4WGJ5SkViRkF2TWpYenFOOS1pMmpDUUFvTDlqYVJxZXBhNFN4SWFKMWZ4bFd0UndZcG9vS3Z1YUJkVHVxNDA?oc=5",
+     "date": "2026-11-29T16:01:04+00:00",
+     "source": "www.news24bd.tv"
     },
     {
      "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে : মাহদী আমিন - dbcnews.tv",
