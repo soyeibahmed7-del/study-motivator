@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:20:41.397766+00:00",
+ "generated_at": "2026-12-06T18:42:35.623024+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -62,10 +62,11 @@
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
+   "name": "Inter-Board (শিক্ষা বোর্ড)",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "ok",
+   "status": "error",
+   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
    "items": []
   },
   {
@@ -151,6 +152,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "ঠাকুরগাঁওয়ে দেয়াল ধসে প্রাণ গেল এসএসসি পরীক্ষার্থীর - Dhaka Mail",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVdXF6QWVWWk40Ym9HNGd5dW1qNVc4cEdYTzgxOTM2dkRQRVowSzNLOTNjTVA2YXhJb3E4eWg2bjl5LTZHdUg4WE5tVkE?oc=5",
+     "date": "2026-12-06T13:08:41+00:00",
+     "source": "Dhaka Mail"
+    },
+    {
      "title": "সোহরাওয়ার্দী কলেজের শিক্ষাথীকে বাস থেকে ফেলে দেওয়ায় দুই বাস আটক - Daily Bangla Post",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mOWtJajZ3ZzF2aEVZYzRqN2p5T19Xd0lwUXZHeE0xZnZldXNKNGIxS2RpazFhQ002eUpDOXF3SUhpamZNUDVJN0NoOWIwVFlSTUEw?oc=5",
      "date": "2026-12-06T05:02:00+00:00",
@@ -167,6 +174,12 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwb25pYzJKX3Izd1BEWEVPWnBTSWJwWUM3TGhqbUhiQ2VFSWZONHpuWmlRaGRBci13TXkwdi1KaU5nVlN5bm9PSnJpTnRXTXUxOVJlY3VRYnJFdDNjZ2JBWWd3?oc=5",
      "date": "2026-12-03T00:33:00+00:00",
      "source": "EyeNews.news"
+    },
+    {
+     "title": "এসএসসির ৩০০ উত্তরপত্রের সব কটির ভুল মূল্যায়ন, পরীক্ষককে শোকজ - প্রথম আলো",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZNFltYlk4NTZEN1JUejJrWGFxLUJTNDVPQXp5NGFyWDRLbVB4dFhPaUk1bGxwRTZnTmxXN3JfQy1BdkNNamZvZzBleC1ZVDZhRE1iQVMxanVRS3pPd015MzZsWmEya1ZFVG9V0gF4QVVfeXFMT09sOHNzWG5RMHd4R2JUV3h1MjVHa1NWa1gyVk1ESWV6N01JV1RKNDIycFJkSXFuWTZvUjh2dWFkVXlCZndxbnVZQUdoS29DQVlOZFlWT0hPLXpOT19rYXp3QmhnMW51bGUzUUExX0JXMzVXNmFGVGdn?oc=5",
+     "date": "2026-12-02T09:32:46+00:00",
+     "source": "প্রথম আলো"
     },
     {
      "title": "এমবিবিএস–বিডিএসে ভর্তিতে আবেদন শেষ কাল - প্রথম আলো",
@@ -193,10 +206,10 @@
      "source": "প্রথম আলো"
     },
     {
-     "title": "গোপালগঞ্জের এইচএসসি সম্পূরক পরীক্ষা সরিয়ে নেয়া হলো অন্য দুই জেলায় - bvnews24",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVeVBfYVFoV1FXeDVzZC1FRExwRDZNbmpseGtKRzE4THkxX1ZKWERna1g2YWxvTldQM0p5cFczV1hWYzUyRFBWVF9BVTJhcnU1RlVXT2c3aWo0Zw?oc=5",
-     "date": "2026-11-29T19:35:53+00:00",
-     "source": "bvnews24"
+     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে : মাহদী আমিন - শিক্ষাবার্তা ডট কম",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vQkRVMzYtb19fRFVxN0RVaVlDT29SRTFLZjFFY1ZES0tsQUJkOUpqTFBWQ2c2R0lhZ25ZRFlhX1NCelk5M1c4?oc=5",
+     "date": "2026-11-29T18:46:14+00:00",
+     "source": "শিক্ষাবার্তা ডট কম"
     },
     {
      "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে : মাহদী আমিন - dbcnews.tv",
@@ -205,22 +218,10 @@
      "source": "dbcnews.tv"
     },
     {
-     "title": "গোপালগঞ্জের এইচএসসি সাপ্লিমেন্টারি পরীক্ষা হবে মাদারীপুর-ফরিদপুরে - dhakapost.com",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4aEFwU2xSeVk4ZVBiN2ppRnBSWjUyTWdPcmtEZ2xLSHQwM1FmallXcU5QS19iVDc3Ukd6Z1BpR01id2tyc2FXS0FwY0dtbU11WnN4Wg?oc=5",
-     "date": "2026-11-29T11:49:37+00:00",
-     "source": "dhakapost.com"
-    },
-    {
      "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন হবে: মাহদী আমিন - Dinajpur TV",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wbVJmaWdORU1XRmJGVlJKV192aU9tZmtNREY2QUVGZ3g2SkhSM1NqRWpKbDVvSVlFbDdNaTA4TWlEQ3ctV21vWlZfbVVhRmJKaEk5MA?oc=5",
      "date": "2026-11-29T10:22:36+00:00",
      "source": "Dinajpur TV"
-    },
-    {
-     "title": "গোপালগঞ্জে হচ্ছে না এইচএসসির সাপ্লিমেন্টারি পরীক্ষা - অর্থসূচক",
-     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPYkNnTms0R1M0bHljdUk2ZUhEdEFmeVNzdGxoN3RUcnFONUVINi1UWEs4OEJCY2NiWFNDUFpnX18wVnhlWXZyWF9acXVfUHA5cGY3YW9ra0ZXckRINjQ5eGhycWtsVEQ4bTJYUHhNR1lacDUxOHVodWY1SEU0RHpYZVZsZzRfdDRuTmtxVTVxXzhtdFRMUFBrQjhXWnhfR1NQdFZMWk9PM0NjeUs3LWdNNUpZQjRZbUlON0xMRncyZXdpRWFkOEZaelBxNVVaYzBtX3NURnRKMU5fZUxDZmROQzZmTFUzd2NzTUJyQV9DT3BlY19la2VYTnFPc0VoWlRoY3JnS3pyaFVBckc4T3h3VkFvUXJDcUo5cVZpZEhBdFhqMS05Ukhvb0djQ1hNdWZSOGtXWm1hazU3bUpvUEx0cG1TektyQ1R1aXMxbzVDMEtjTGRvaUFwdQ?oc=5",
-     "date": "2026-11-29T08:53:50+00:00",
-     "source": "অর্থসূচক"
     }
    ]
   },
