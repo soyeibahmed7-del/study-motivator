@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:16:14.719333+00:00",
+ "generated_at": "2026-12-06T07:20:41.397766+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -151,6 +151,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "সোহরাওয়ার্দী কলেজের শিক্ষাথীকে বাস থেকে ফেলে দেওয়ায় দুই বাস আটক - Daily Bangla Post",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mOWtJajZ3ZzF2aEVZYzRqN2p5T19Xd0lwUXZHeE0xZnZldXNKNGIxS2RpazFhQ002eUpDOXF3SUhpamZNUDVJN0NoOWIwVFlSTUEw?oc=5",
+     "date": "2026-12-06T05:02:00+00:00",
+     "source": "Daily Bangla Post"
+    },
+    {
      "title": "সোহরাওয়ার্দী কলেজ শিক্ষার্থীকে হেনস্তা, দুই বাস আটক - agrajatrapratidin.com",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbE5mU3AyUzRvRmdrQ3JUcE5tZWFWTU00bzRMdGFJekVGVjR4cmIwOUtGbDdvS3B6VUJFMDJJSGJkcW1kZjlQTWZTZm96UC1yb0RZSVlucURpc091ckNKTHlpV3M?oc=5",
      "date": "2026-12-05T18:08:00+00:00",
@@ -215,12 +221,6 @@
      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPYkNnTms0R1M0bHljdUk2ZUhEdEFmeVNzdGxoN3RUcnFONUVINi1UWEs4OEJCY2NiWFNDUFpnX18wVnhlWXZyWF9acXVfUHA5cGY3YW9ra0ZXckRINjQ5eGhycWtsVEQ4bTJYUHhNR1lacDUxOHVodWY1SEU0RHpYZVZsZzRfdDRuTmtxVTVxXzhtdFRMUFBrQjhXWnhfR1NQdFZMWk9PM0NjeUs3LWdNNUpZQjRZbUlON0xMRncyZXdpRWFkOEZaelBxNVVaYzBtX3NURnRKMU5fZUxDZmROQzZmTFUzd2NzTUJyQV9DT3BlY19la2VYTnFPc0VoWlRoY3JnS3pyaFVBckc4T3h3VkFvUXJDcUo5cVZpZEhBdFhqMS05Ukhvb0djQ1hNdWZSOGtXWm1hazU3bUpvUEx0cG1TektyQ1R1aXMxbzVDMEtjTGRvaUFwdQ?oc=5",
      "date": "2026-11-29T08:53:50+00:00",
      "source": "অর্থসূচক"
-    },
-    {
-     "title": "গোপালগঞ্জে হচ্ছে না এইচএসসির সাপ্লিমেন্টারি পরীক্ষা, কেন্দ্র স্থানান্তর অন্য জেলায় - শিক্ষাবার্তা ডট কম",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1LVczY040ajUwRkh5THFLa19zMlhrTW5Yb2xTYk9wRjJyM2otejctTnVWcnFqS05xOWg2T1R5dDIxaG51THpF?oc=5",
-     "date": "2026-11-29T06:46:03+00:00",
-     "source": "শিক্ষাবার্তা ডট কম"
     }
    ]
   },
@@ -244,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-05",
+  "generated_date": "2026-12-06",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
