@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:42:35.623024+00:00",
+ "generated_at": "2026-12-07T01:51:05.401577+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -62,11 +62,10 @@
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড)",
+   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "error",
-   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
+   "status": "ok",
    "items": []
   },
   {
@@ -152,12 +151,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "ঠাকুরগাঁওয়ে দেয়াল ধসে প্রাণ গেল এসএসসি পরীক্ষার্থীর - Dhaka Mail",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVdXF6QWVWWk40Ym9HNGd5dW1qNVc4cEdYTzgxOTM2dkRQRVowSzNLOTNjTVA2YXhJb3E4eWg2bjl5LTZHdUg4WE5tVkE?oc=5",
-     "date": "2026-12-06T13:08:41+00:00",
-     "source": "Dhaka Mail"
-    },
-    {
      "title": "সোহরাওয়ার্দী কলেজের শিক্ষাথীকে বাস থেকে ফেলে দেওয়ায় দুই বাস আটক - Daily Bangla Post",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mOWtJajZ3ZzF2aEVZYzRqN2p5T19Xd0lwUXZHeE0xZnZldXNKNGIxS2RpazFhQ002eUpDOXF3SUhpamZNUDVJN0NoOWIwVFlSTUEw?oc=5",
      "date": "2026-12-06T05:02:00+00:00",
@@ -206,22 +199,28 @@
      "source": "প্রথম আলো"
     },
     {
-     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে : মাহদী আমিন - শিক্ষাবার্তা ডট কম",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vQkRVMzYtb19fRFVxN0RVaVlDT29SRTFLZjFFY1ZES0tsQUJkOUpqTFBWQ2c2R0lhZ25ZRFlhX1NCelk5M1c4?oc=5",
-     "date": "2026-11-29T18:46:14+00:00",
-     "source": "শিক্ষাবার্তা ডট কম"
-    },
-    {
-     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে : মাহদী আমিন - dbcnews.tv",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81ZjRNa1czUVdzQ3dNcXVvd3FTWXBtRG5iQ1piTW1TdFZXOXF4bmlzMmprQS1YbHR5bHgwZWNWcVhpdHZodUNoYThn?oc=5",
-     "date": "2026-11-29T15:49:04+00:00",
-     "source": "dbcnews.tv"
-    },
-    {
      "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন হবে: মাহদী আমিন - Dinajpur TV",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wbVJmaWdORU1XRmJGVlJKV192aU9tZmtNREY2QUVGZ3g2SkhSM1NqRWpKbDVvSVlFbDdNaTA4TWlEQ3ctV21vWlZfbVVhRmJKaEk5MA?oc=5",
      "date": "2026-11-29T10:22:36+00:00",
      "source": "Dinajpur TV"
+    },
+    {
+     "title": "Rajshahi Board holds views-exchange on HSC supplementary exams ​ - dailycountrytodaybd.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGJDTnQwcVZ3c05PRDVrZGVPSVFrcmJwcm82TmtZcXZUd3A1Y0N0OG1pSWZ2Um1NZ0xpT3NVbVFmdi1TRThTOEhzLV9MRTB2Umw1X2czRER0SXY0WG41Wlhxd0o2SjF0Q0pnSUpBeWdGSkQ1Q3FBdmluOGVva3d4STZtSW9oM0NVT1QxbDA0VmNBYVFBdVVZZnhpRmR4aVBhdTVBTjl2d0hZaEQ0cmlR?oc=5",
+     "date": "2026-11-26T16:36:12+00:00",
+     "source": "dailycountrytodaybd.com"
+    },
+    {
+     "title": "মেডিক্যাল-ডেন্টালে ভর্তি বিজ্ঞপ্তি প্রকাশ, আজ থেকেই আবেদন শুরু - শিক্ষক বাতায়ন",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMGotejE3VlZtX0lVdEd5LWN0NFdWNkhMOTVCaWtyYTh4VXB2cElUTVpGM0xFZDc2N20zWVBsVGtCeklqU1VJbEtLRjZqWVBhWlplcUxKUzNYUW8?oc=5",
+     "date": "2026-11-25T04:41:00+00:00",
+     "source": "শিক্ষক বাতায়ন"
+    },
+    {
+     "title": "এসএসসিতে কৃতি শিক্ষার্থীদের ল্যাপটপ দেবে সরকার - www.pnsnews24.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50cEJmNmtHalk1Y0doeWY2MkFSSUJ4UGg1MDh0WEtfXzFpM2ZaZjVQU0o0cWcza3h0bi0zbmlKdmMyM1F2bzY4aVdyWTZpRzk5NUN5LV9GUmo5XzQ?oc=5",
+     "date": "2026-11-24T08:00:00+00:00",
+     "source": "www.pnsnews24.com"
     }
    ]
   },
@@ -245,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
