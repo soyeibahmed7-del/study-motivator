@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:40:27.156222+00:00",
+ "generated_at": "2026-12-11T03:20:55.671341+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -62,10 +62,11 @@
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
+   "name": "Inter-Board (শিক্ষা বোর্ড)",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "ok",
+   "status": "error",
+   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
    "items": []
   },
   {
@@ -117,11 +118,6 @@
      "match": "related"
     },
     {
-     "title": "২০২৬ সালের সংস্কৃত ও পালি পরীক্ষার তত্ত্বাবধায়ক নিয়োগ সংক্রান্ত। ০৯-১২-২০২৬ নতুন সাধারণ",
-     "url": "https://dshe.gov.bd/pages/notices/২০২৬-সালের-সংস্কৃত-ও-পালি-পরিক্ষার-তত্ত্বাবধায়ক-নিয়োগ-সংক্রান্ত--6b19002285fd12ded0a90ecf",
-     "match": "related"
-    },
-    {
      "title": "সকল নোটিশ দেখুন",
      "url": "https://dshe.gov.bd/pages/notices",
      "match": "related"
@@ -140,6 +136,11 @@
      "title": "এমপিও/ইএফটি নোটিশ",
      "url": "https://dshe.gov.bd/pages/notices/6919996181fc96cef9e62ed8",
      "match": "related"
+    },
+    {
+     "title": "এমপিও নোটিশ (emis.gov.bd)",
+     "url": "http://emis.gov.bd",
+     "match": "related"
     }
    ]
   },
@@ -151,16 +152,40 @@
    "status": "ok",
    "items": [
     {
+     "title": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ ৩১ ডিসেম্বর - খবরের কাগজ",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KdTBPVkQybkhhVTQ2aUpzSVhzV1pfNmFCd0VGalZvQ3RXWlotaU5zaHl3aWxIc3RJNzVvZGF4NW9DSDNWUUZ6dXB3dGdCMHFwc2d1Znl6RXM?oc=5",
+     "date": "2026-12-10T20:48:45+00:00",
+     "source": "খবরের কাগজ"
+    },
+    {
+     "title": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল ৩১ ডিসেম্বর - দেশ রূপান্তর",
+     "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPclNOdVdETHRzNVhjU2VLZE9KV1BtVVlnTWRfNTBBeGZYanljWVM5dEp2MWd4UUtRVEpiWUxza0k5NDd0YU1BTFRHbTVKT3IxbG9xeGY0RFd3eHlYTHlCMm1UWTV1XzB3cVBhNHd3eHJXanZ3M1kwWlNveFh1MWs0REZLcTRpaDhyQkd2WGZReWNvQU4xci04Umo0ajUwVlJVQl9VcW5ZTDlTQm1Ea19NMkJWQ3pfWmtSLXQ2ZUc5VEk3VkpqVHpFR2daVk1QTkEtQURvRUZ0b3gyanYzeExFWFFfckJMU0drS1JaOTBJaWNMX0ZsTWpOYnVQWGxVYVVOYXdTR3drLUM2VTVjR0FHVjhISVFJaVMzejNqcEJwSWNjNXNQS2dxN0NOSlpLc3k1X3VqekFQQ2FsY1pQZVhndWVoNWx3M0VnSU5xN2dCMjFKWkFuWkJlWXZqVWIxem4zbGVHTTBQQzlJTFp6MEo4TW1oaGY3UTRpX1VldDAyUERyMnVDZ0FSbkw1WVFRODNXM3JjdkFIbm5CTkJQU2lGTjRoR3dONkhmRmNHU1pCM0c0OHcwdF9teHZWYk9xOVFQV2w1X2xLTVJlU2pYQ2k4MVpBRlhqT3FZSjV6WGEyZnNLa2hXMGhPY2ZtVEthdXdmZUNtd2xuR1B2cExPYk1OazkweE1XRjd3RWRrRzE1ZG9qN3J6czJlVGIzcmY5Y25YQ1VBWHNtVm1ONF9TNzZOYkUyRVNUOWpGUllCRUNOdk1VeXVUMWVhd3Z6VdIB0ARBVV95cUxOT0F4UWhzRFRLM01zRmM4cWRuRjNjNUJrMWwxMVZWYkx1c3Z3eGFraFJYZXVvZlM3a0dUV21LRWplek1nT0RST1lHMTlTTjZKU0tyb1gxN1E1enVsRk1uOWRpRlltdVFLcmRxZGV3b09fdDRvNmc5U3JaSmRiSDdlWGd2alhiN0RwXzJxZXAwRUxpcDRCT3RyOG90aUNLMEEtQjZRc1N5Wmk3UUVSc1JWMkF5RXk3LW95SHhoMWd5Nkw0cUFJLV9Pem14VDZoNDVmVl84OEpLUFBTOC1jVWJaWko4MzhLUXZVTU1TUlA5WDRMaG5iRkNMamw5cGF1YWdwTFIwU3l0S3hsRWJ2LTQ0Qmw0TnNpcUdDMkc0TC1SYVZIRE1MT3I4Wjc5SUxxWUFRc3l6OWtBS083d1FoRzEyQzdJam5hTnh6YmhBWk0zYkVqZ0ZkY3pKQ3FPNHkwOV9nVUh1ZkFfSnBPY3J5SFRUX2hCUDlQZlczeVV4eng3ZnVUV2hlTXBLTTVPM2NDV2UyUW1yMHFDYlBzN2plWVV5b1dub1dQVEJyUTVpb3NxU0VPS3VQbU15SE9kUGExUnhRUEt0TV9ERVdTZl8tNG94d1pmS1ozN0ZpaFllTURLbkhWamRCUlZVNzJjdFJhR04wTWl5QWRRaXRsdmlsQ0pVRndpSmJuMHM4Q0N5V2N6RVZzLTBqWVpEaEdtQ1hCQlc5OHFNMm1neGlsSHU4MUp1RDdPZkFXd3lJbmtHdG5qV0ZWM1RlSmRrTmtmR3NxVXls?oc=5",
+     "date": "2026-12-10T12:59:31+00:00",
+     "source": "দেশ রূপান্তর"
+    },
+    {
+     "title": "১ ফেব্রুয়ারি থেকে এইচএসসির ফরম পূরণ শুরু - www.pnsnews24.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRk4wTGk1VTAxOTZVamIyMjVyeURSSWp4elNQYWNxMnR4S3YyYko0bUhfMGh3cFE2RDg2VzdCeEJCR2VfeUtwaWFCYzRybU1RejlBcUVtSU4zZlU?oc=5",
+     "date": "2026-12-10T10:44:00+00:00",
+     "source": "www.pnsnews24.com"
+    },
+    {
+     "title": "লং থান বিমানবন্দরের কার্যক্রম শুরু হতে বিলম্বের ফলে ACV, SCS, ভিয়েটজেট-এর উপর কী প্রভাব পড়বে...? - Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGV3NDlLVGVNS3RzUFRuaUF6NnpkSXM5b1dDMUZkNW95cXQ4eHJLNmJfWkNfT0o5c29rQmFlcFRlVHBWZmxXN05RVEFpbm4tbkNXbThCcXBUejU1RDRRcnVKR200dHBRSWNIOE5QU05NcXBzeVdWVlk5VTl4bktGaEZuVzg2UDNxUEFwcnlRamNBd3RpYi1wSGNn?oc=5",
+     "date": "2026-12-10T08:23:55+00:00",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাশেও আবেদনের সুযোগ - এখন টিভি",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91a1J2bUtNYWtlam5hc2o1MmxfZXpYamliTnN0SUV4SFRJOFhZYklXRFR4bmJWazZkSEZyalZtdHJTOE95LUJTUTZNZldiNmZ6NnFaYlF5eC1HaHFsbk82b2FZcWcyVlE?oc=5",
+     "date": "2026-12-09T09:01:44+00:00",
+     "source": "এখন টিভি"
+    },
+    {
      "title": "আশা জাগিয়েও শেষ হাসি হাসা হলো না, হোয়াইটওয়াশের লজ্জায় বাংলাদেশ - Dhaka Mail",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qdnpSbjZQWGxPRTZLNWFNa0tJaXRZRHBaOF9ac1JTTnZyYnItSHdCZGVtMFFOWW1BbXV5ZXZxdzB1T3dqUWo1amVudw?oc=5",
      "date": "2026-12-07T19:59:21+00:00",
      "source": "Dhaka Mail"
-    },
-    {
-     "title": "এসএসসির ৩০০ উত্তরপত্রের সব কটির ভুল মূল্যায়ন, পরীক্ষককে শোকজ - প্রথম আলো",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZNFltYlk4NTZEN1JUejJrWGFxLUJTNDVPQXp5NGFyWDRLbVB4dFhPaUk1bGxwRTZnTmxXN3JfQy1BdkNNamZvZzBleC1ZVDZhRE1iQVMxanVRS3pPd015MzZsWmEya1ZFVG9V0gF4QVVfeXFMT09sOHNzWG5RMHd4R2JUV3h1MjVHa1NWa1gyVk1ESWV6N01JV1RKNDIycFJkSXFuWTZvUjh2dWFkVXlCZndxbnVZQUdoS29DQVlOZFlWT0hPLXpOT19rYXp3QmhnMW51bGUzUUExX0JXMzVXNmFGVGdn?oc=5",
-     "date": "2026-12-02T09:32:46+00:00",
-     "source": "প্রথম আলো"
     },
     {
      "title": "এমবিবিএস–বিডিএসে ভর্তিতে আবেদন শেষ কাল - প্রথম আলো",
@@ -197,30 +222,6 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tdWVpem4tcmFicmpGbEl6TUU0R1VocFdxa1VNWThLenBzZFlwLWh5WXgxYlpfTXJhZ3hMd01wcUVmeHRnb3VIbm1qRjFTdURV?oc=5",
      "date": "2026-11-24T16:13:32+00:00",
      "source": "dhakapost.com"
-    },
-    {
-     "title": "এইচএসসি খাতা পুনর্নিরীক্ষণের ফল প্রকাশ আজ - www.pnsnews24.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcU9XRFpvSFdJMzJHMDZiUlBYX0dCSjhGR1N6S1FjR0pJVWdPR3hPVW1JM1JWb2dyTkJYVHV2NDJkU2ZHM1p0VEhrTklRTm5ybUhxamRTOU9RR0U?oc=5",
-     "date": "2026-11-23T08:00:00+00:00",
-     "source": "www.pnsnews24.com"
-    },
-    {
-     "title": "HSC Board Challenge Result 2026: রেজাল্ট দেখুন এক ক্লিকে - Binodon69",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Kckhza1FxQi14UHBheWZfYzU3aVNZc0Ytcy1rNEUwV1ljVmwzYktmQVREeWxybnVUc2NwdFhObXg4Y0VBWGdkRkZQc25yT2cwN1dtdXNRN0JKX29lS3p1eUpB?oc=5",
-     "date": "2026-11-23T08:00:00+00:00",
-     "source": "Binodon69"
-    },
-    {
-     "title": "নতুন রূপে মঞ্চে ফিরল ১৯৬৫ সালের হাসির নাটক ‘বর সংকট - Channel i Online",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3FkS0JxM04ybVVfb1lKTGxaNEJmVllQSVJsNEV2Y2JjQUZ4VW15SHo5YXB0MXZWbDlNeFYxZUhiOFdsbjNPMGd4ZkJDQlFHZ3JGM2FURUNHWndBY3didG1ic25NTVBOSVNkS2NFLUFnYkFmVG9Bblh5Z2c5a2xzWFNWODFtbDFBWVRkTk1B?oc=5",
-     "date": "2026-11-21T08:00:00+00:00",
-     "source": "Channel i Online"
-    },
-    {
-     "title": "বাকশিল্পাঙ্গনের নতুন সভাপতি হাসিব বিল্লাহ, সাধারণ সম্পাদক নূৎফা - Amar Desh",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQjJRVWp3ZWRiN0dlODFNMDNTd1BkdGVJbjVWalQtbV91Uks1MWQ1aFpndDZjeVA1ZmVGcU1YaWhpeEMwT2FscWJYN0JoRnZodGk2UUNnY3JEZ0VkZnpV0gFkQVVfeXFMTVFwY0J5dV9RV2NubV9xOGNFNXNFdWc5TzJYdVBudkt2V0ZxemljeVhmc2ZjcTdXQ2IxendQMDlzd1FwZHVZajk1UjdTdmFWclM0UkJXTXhGSEZuT2twWmlhSHljVA?oc=5",
-     "date": "2026-11-21T08:00:00+00:00",
-     "source": "Amar Desh"
     }
    ]
   },
@@ -244,7 +245,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
