@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:43:39.568606+00:00",
+ "generated_at": "2026-12-13T05:56:14.692047+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -157,18 +157,6 @@
      "source": "দেশ রূপান্তর"
     },
     {
-     "title": "১ ফেব্রুয়ারি থেকে এইচএসসির ফরম পূরণ শুরু - www.pnsnews24.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRk4wTGk1VTAxOTZVamIyMjVyeURSSWp4elNQYWNxMnR4S3YyYko0bUhfMGh3cFE2RDg2VzdCeEJCR2VfeUtwaWFCYzRybU1RejlBcUVtSU4zZlU?oc=5",
-     "date": "2026-12-10T10:44:00+00:00",
-     "source": "www.pnsnews24.com"
-    },
-    {
-     "title": "লং থান বিমানবন্দরের কার্যক্রম শুরু হতে বিলম্বের ফলে ACV, SCS, ভিয়েটজেট-এর উপর কী প্রভাব পড়বে...? - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGV3NDlLVGVNS3RzUFRuaUF6NnpkSXM5b1dDMUZkNW95cXQ4eHJLNmJfWkNfT0o5c29rQmFlcFRlVHBWZmxXN05RVEFpbm4tbkNXbThCcXBUejU1RDRRcnVKR200dHBRSWNIOE5QU05NcXBzeVdWVlk5VTl4bktGaEZuVzg2UDNxUEFwcnlRamNBd3RpYi1wSGNn?oc=5",
-     "date": "2026-12-10T08:23:55+00:00",
-     "source": "Vietnam.vn"
-    },
-    {
      "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাশেও আবেদনের সুযোগ - এখন টিভি",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91a1J2bUtNYWtlam5hc2o1MmxfZXpYamliTnN0SUV4SFRJOFhZYklXRFR4bmJWazZkSEZyalZtdHJTOE95LUJTUTZNZldiNmZ6NnFaYlF5eC1HaHFsbk82b2FZcWcyVlE?oc=5",
      "date": "2026-12-09T09:01:44+00:00",
@@ -221,6 +209,18 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Kckhza1FxQi14UHBheWZfYzU3aVNZc0Ytcy1rNEUwV1ljVmwzYktmQVREeWxybnVUc2NwdFhObXg4Y0VBWGdkRkZQc25yT2cwN1dtdXNRN0JKX29lS3p1eUpB?oc=5",
      "date": "2026-11-23T08:00:00+00:00",
      "source": "Binodon69"
+    },
+    {
+     "title": "এইচএসসি খাতা পুনর্নিরীক্ষণের ফল প্রকাশ আজ - www.pnsnews24.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcU9XRFpvSFdJMzJHMDZiUlBYX0dCSjhGR1N6S1FjR0pJVWdPR3hPVW1JM1JWb2dyTkJYVHV2NDJkU2ZHM1p0VEhrTklRTm5ybUhxamRTOU9RR0U?oc=5",
+     "date": "2026-11-22T08:00:00+00:00",
+     "source": "www.pnsnews24.com"
+    },
+    {
+     "title": "চেন্নাইয়ের হাসি এখন আবার অস্ট্রেলিয়ার - bdnews24.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82Y2tsSmYxQXVzNHg0bHFvZDI1V25URHkxenR0TDgyVUNSemdvTDhMTTRmaUUzUWVfSHoxN0dwcmRUVFJfcF9WNG9EaVU4djdvOHhmUEthREstZw?oc=5",
+     "date": "2026-11-06T08:00:00+00:00",
+     "source": "bdnews24.com"
     }
    ]
   },
@@ -244,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-12",
+  "generated_date": "2026-12-13",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
