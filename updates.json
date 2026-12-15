@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:23:35.378473+00:00",
+ "generated_at": "2026-12-15T19:28:29.189746+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
+     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +39,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -51,6 +46,16 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
+     "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
+     "match": "related"
+    },
+    {
+     "title": "টেন্ডার নোটিশ",
+     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -107,11 +112,6 @@
      "match": "related"
     },
     {
-     "title": "সারাদেশে সকল মাধ্যমিক বিদ্যালয়ে বার্ষিক পরীক্ষার ফলাফল প্রকাশ ও ২০২৭ শিক্ষাবর্ষের বিনামুল্যে পাঠপুস্তক বিতরণ অনুষ্ঠান উদযাপন প্রসঙ্গে। ০৯-১২-২০২৬ নতুন সাধারণ",
-     "url": "https://dshe.gov.bd/pages/notices/সারাদেশে-সকল-মাধ্যমিক-বিদ্যালয়ে-বার্ষিক-পরীক্ষার-ফলাফল-প্রকাশ-ও-২০২৭-শিক্ষাবর্ষের-বিনামুল্যে-পাঠপুস্তক-বিতরণ-অনুষ্ঠান-উদযাপন-প্রসঙ্গে-tbcqdm-6b196b646af7fd979b0e2d56",
-     "match": "related"
-    },
-    {
      "title": "সকল নোটিশ দেখুন",
      "url": "https://dshe.gov.bd/pages/notices",
      "match": "related"
@@ -135,6 +135,11 @@
      "title": "এমপিও নোটিশ (emis.gov.bd)",
      "url": "http://emis.gov.bd",
      "match": "related"
+    },
+    {
+     "title": "নোটিশ/ অফিস আদেশ",
+     "url": "https://dshe.gov.bd/pages/press-releases",
+     "match": "related"
     }
    ]
   },
@@ -146,10 +151,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল ৩১ ডিসেম্বর - দেশ রূপান্তর",
-     "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPclNOdVdETHRzNVhjU2VLZE9KV1BtVVlnTWRfNTBBeGZYanljWVM5dEp2MWd4UUtRVEpiWUxza0k5NDd0YU1BTFRHbTVKT3IxbG9xeGY0RFd3eHlYTHlCMm1UWTV1XzB3cVBhNHd3eHJXanZ3M1kwWlNveFh1MWs0REZLcTRpaDhyQkd2WGZReWNvQU4xci04Umo0ajUwVlJVQl9VcW5ZTDlTQm1Ea19NMkJWQ3pfWmtSLXQ2ZUc5VEk3VkpqVHpFR2daVk1QTkEtQURvRUZ0b3gyanYzeExFWFFfckJMU0drS1JaOTBJaWNMX0ZsTWpOYnVQWGxVYVVOYXdTR3drLUM2VTVjR0FHVjhISVFJaVMzejNqcEJwSWNjNXNQS2dxN0NOSlpLc3k1X3VqekFQQ2FsY1pQZVhndWVoNWx3M0VnSU5xN2dCMjFKWkFuWkJlWXZqVWIxem4zbGVHTTBQQzlJTFp6MEo4TW1oaGY3UTRpX1VldDAyUERyMnVDZ0FSbkw1WVFRODNXM3JjdkFIbm5CTkJQU2lGTjRoR3dONkhmRmNHU1pCM0c0OHcwdF9teHZWYk9xOVFQV2w1X2xLTVJlU2pYQ2k4MVpBRlhqT3FZSjV6WGEyZnNLa2hXMGhPY2ZtVEthdXdmZUNtd2xuR1B2cExPYk1OazkweE1XRjd3RWRrRzE1ZG9qN3J6czJlVGIzcmY5Y25YQ1VBWHNtVm1ONF9TNzZOYkUyRVNUOWpGUllCRUNOdk1VeXVUMWVhd3Z6VdIB0ARBVV95cUxOT0F4UWhzRFRLM01zRmM4cWRuRjNjNUJrMWwxMVZWYkx1c3Z3eGFraFJYZXVvZlM3a0dUV21LRWplek1nT0RST1lHMTlTTjZKU0tyb1gxN1E1enVsRk1uOWRpRlltdVFLcmRxZGV3b09fdDRvNmc5U3JaSmRiSDdlWGd2alhiN0RwXzJxZXAwRUxpcDRCT3RyOG90aUNLMEEtQjZRc1N5Wmk3UUVSc1JWMkF5RXk3LW95SHhoMWd5Nkw0cUFJLV9Pem14VDZoNDVmVl84OEpLUFBTOC1jVWJaWko4MzhLUXZVTU1TUlA5WDRMaG5iRkNMamw5cGF1YWdwTFIwU3l0S3hsRWJ2LTQ0Qmw0TnNpcUdDMkc0TC1SYVZIRE1MT3I4Wjc5SUxxWUFRc3l6OWtBS083d1FoRzEyQzdJam5hTnh6YmhBWk0zYkVqZ0ZkY3pKQ3FPNHkwOV9nVUh1ZkFfSnBPY3J5SFRUX2hCUDlQZlczeVV4eng3ZnVUV2hlTXBLTTVPM2NDV2UyUW1yMHFDYlBzN2plWVV5b1dub1dQVEJyUTVpb3NxU0VPS3VQbU15SE9kUGExUnhRUEt0TV9ERVdTZl8tNG94d1pmS1ozN0ZpaFllTURLbkhWamRCUlZVNzJjdFJhR04wTWl5QWRRaXRsdmlsQ0pVRndpSmJuMHM4Q0N5V2N6RVZzLTBqWVpEaEdtQ1hCQlc5OHFNMm1neGlsSHU4MUp1RDdPZkFXd3lJbmtHdG5qV0ZWM1RlSmRrTmtmR3NxVXls?oc=5",
-     "date": "2026-12-10T12:59:31+00:00",
-     "source": "দেশ রূপান্তর"
+     "title": "১ ফেব্রুয়ারি থেকে এইচএসসির ফরম পূরণ শুরু - www.pnsnews24.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRk4wTGk1VTAxOTZVamIyMjVyeURSSWp4elNQYWNxMnR4S3YyYko0bUhfMGh3cFE2RDg2VzdCeEJCR2VfeUtwaWFCYzRybU1RejlBcUVtSU4zZlU?oc=5",
+     "date": "2026-12-10T10:44:00+00:00",
+     "source": "www.pnsnews24.com"
     },
     {
      "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাশেও আবেদনের সুযোগ - এখন টিভি",
@@ -158,16 +163,16 @@
      "source": "এখন টিভি"
     },
     {
-     "title": "আশা জাগিয়েও শেষ হাসি হাসা হলো না, হোয়াইটওয়াশের লজ্জায় বাংলাদেশ - Dhaka Mail",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qdnpSbjZQWGxPRTZLNWFNa0tJaXRZRHBaOF9ac1JTTnZyYnItSHdCZGVtMFFOWW1BbXV5ZXZxdzB1T3dqUWo1amVudw?oc=5",
-     "date": "2026-12-07T19:59:21+00:00",
-     "source": "Dhaka Mail"
-    },
-    {
      "title": "এমবিবিএস–বিডিএসে ভর্তিতে আবেদন শেষ কাল - প্রথম আলো",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa19YNkd3al8zN2NGd2UyWUN0LTAzekFsbTVXOHNhN1I4NGx1V3NXbE1LdXVRTnZwcTR4MVFFSTFkb3VGcVJWLU9mTkFvZ2RCR2VCaURTaDZGbzZEM3A2czJJRGZIcFdX0gF2QVVfeXFMTU5BbHl0NGlrMHFTZlJfcFdHN3VMc2tUS0c4Rzh2bnppZWtVMktoSGhSckptR091TTJPVFNiSUR1Q1hVdkg3QVBFUXV1aDZsN0d3WDlYUkt5NHE0amZNZzdlVDNuZkgxNjhHSjdyT2luQ0NEbEZOZw?oc=5",
      "date": "2026-12-01T08:00:00+00:00",
      "source": "প্রথম আলো"
+    },
+    {
+     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে : মাহদী আমিন - dbcnews.tv",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81ZjRNa1czUVdzQ3dNcXVvd3FTWXBtRG5iQ1piTW1TdFZXOXF4bmlzMmprQS1YbHR5bHgwZWNWcVhpdHZodUNoYThn?oc=5",
+     "date": "2026-11-29T15:49:04+00:00",
+     "source": "dbcnews.tv"
     },
     {
      "title": "এমবিবিএস–ডেন্টালে ভর্তিতে আবেদন শুরু, যেভাবে আবেদন করবেন - প্রথম আলো",
@@ -180,18 +185,6 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGJDTnQwcVZ3c05PRDVrZGVPSVFrcmJwcm82TmtZcXZUd3A1Y0N0OG1pSWZ2Um1NZ0xpT3NVbVFmdi1TRThTOEhzLV9MRTB2Umw1X2czRER0SXY0WG41Wlhxd0o2SjF0Q0pnSUpBeWdGSkQ1Q3FBdmluOGVva3d4STZtSW9oM0NVT1QxbDA0VmNBYVFBdVVZZnhpRmR4aVBhdTVBTjl2d0hZaEQ0cmlR?oc=5",
      "date": "2026-11-26T08:00:00+00:00",
      "source": "dailycountrytodaybd.com"
-    },
-    {
-     "title": "মেডিক্যাল-ডেন্টালে ভর্তি বিজ্ঞপ্তি প্রকাশ, আজ থেকেই আবেদন শুরু - শিক্ষক বাতায়ন",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMGotejE3VlZtX0lVdEd5LWN0NFdWNkhMOTVCaWtyYTh4VXB2cElUTVpGM0xFZDc2N20zWVBsVGtCeklqU1VJbEtLRjZqWVBhWlplcUxKUzNYUW8?oc=5",
-     "date": "2026-11-25T08:00:00+00:00",
-     "source": "শিক্ষক বাতায়ন"
-    },
-    {
-     "title": "২০২৮ কোপা আমেরিকার আয়োজক ঘোষণা - dhakapost.com",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tdWVpem4tcmFicmpGbEl6TUU0R1VocFdxa1VNWThLenBzZFlwLWh5WXgxYlpfTXJhZ3hMd01wcUVmeHRnb3VIbm1qRjFTdURV?oc=5",
-     "date": "2026-11-24T16:13:32+00:00",
-     "source": "dhakapost.com"
     },
     {
      "title": "HSC Board Challenge Result 2026: রেজাল্ট দেখুন এক ক্লিকে - Binodon69",
@@ -216,6 +209,18 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82Y2tsSmYxQXVzNHg0bHFvZDI1V25URHkxenR0TDgyVUNSemdvTDhMTTRmaUUzUWVfSHoxN0dwcmRUVFJfcF9WNG9EaVU4djdvOHhmUEthREstZw?oc=5",
      "date": "2026-11-06T08:00:00+00:00",
      "source": "bdnews24.com"
+    },
+    {
+     "title": "মাইকেল হাসিকে কোচিং পরামর্শক হিসেবে নিয়োগ দিল অস্ট্রেলিয়া - Gramer Kagoj News",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kTEt5SkNnNFh2b3dKVnZoa2lITnpZSG9DZEJ1TVhpSTAwSWJMSVh3c2NldTFNRGhsOUxQQkFUeVdDVmJnU0x6a1JUYllVd1dwa0hN?oc=5",
+     "date": "2026-11-06T08:00:00+00:00",
+     "source": "Gramer Kagoj News"
+    },
+    {
+     "title": "HSC Exam results : Ataur Rahman Bhuiyan College secures first place in Sonaimuri, 2nd in Noakhali - dailycountrytodaybd.com",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWRXMzJPZENXRkFqeDR4MEJvOU0xdmhfaWpWWmZ3WHUzemtiREtlQ3oyMHk0Y2tHQnk4cjRqclcxbHk3VHFpd3NxNHdERldHTVBmb1FKZTRHYTFMNVlRdldGRXdkUVhpWjdoRUNLX2hsUlYtSUc4cmVuVklsZ1hyQmRVd1A2TVBIR0JpMTJ2dkNHR1ZySXU3d3VSczQ4UmZYRzcxbndMeU1ZeklnVGx5UWhPNVd5dWNPX0hIb3I4Z0xfZEwxZ0FRZ0VJa05XS1ZhOWc?oc=5",
+     "date": "2026-11-03T08:00:00+00:00",
+     "source": "dailycountrytodaybd.com"
     }
    ]
   },
@@ -239,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
