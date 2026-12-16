@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:11:18.967356+00:00",
+ "generated_at": "2026-12-16T19:54:47.722966+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
+     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +39,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -51,6 +46,16 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
+     "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
+     "match": "related"
+    },
+    {
+     "title": "টেন্ডার নোটিশ",
+     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -146,6 +151,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল ৩১ ডিসেম্বর - The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mSXhmbG4wRkprcHZLUWJ5U1VzMWNiMHlnQk1YMERHOWE1bHdTa0FfMTlrbUk5SmpXMDlGMldpaWE0cVVyYms4VEdRTWExLVlZSWtwcGU1X1A4eTdqY2g4QXVFLWZoSHhNMFExSUVR?oc=5",
+     "date": "2026-12-10T16:10:00+00:00",
+     "source": "The Business Standard"
+    },
+    {
      "title": "১ ফেব্রুয়ারি থেকে এইচএসসির ফরম পূরণ শুরু - www.pnsnews24.com",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRk4wTGk1VTAxOTZVamIyMjVyeURSSWp4elNQYWNxMnR4S3YyYko0bUhfMGh3cFE2RDg2VzdCeEJCR2VfeUtwaWFCYzRybU1RejlBcUVtSU4zZlU?oc=5",
      "date": "2026-12-10T10:44:00+00:00",
@@ -154,7 +165,7 @@
     {
      "title": "এমবিবিএস–বিডিএসে ভর্তিতে আবেদন শেষ কাল - প্রথম আলো",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa19YNkd3al8zN2NGd2UyWUN0LTAzekFsbTVXOHNhN1I4NGx1V3NXbE1LdXVRTnZwcTR4MVFFSTFkb3VGcVJWLU9mTkFvZ2RCR2VCaURTaDZGbzZEM3A2czJJRGZIcFdX0gF2QVVfeXFMTU5BbHl0NGlrMHFTZlJfcFdHN3VMc2tUS0c4Rzh2bnppZWtVMktoSGhSckptR091TTJPVFNiSUR1Q1hVdkg3QVBFUXV1aDZsN0d3WDlYUkt5NHE0amZNZzdlVDNuZkgxNjhHSjdyT2luQ0NEbEZOZw?oc=5",
-     "date": "2026-12-01T08:00:00+00:00",
+     "date": "2026-12-02T08:00:00+00:00",
      "source": "প্রথম আলো"
     },
     {
@@ -162,12 +173,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81ZjRNa1czUVdzQ3dNcXVvd3FTWXBtRG5iQ1piTW1TdFZXOXF4bmlzMmprQS1YbHR5bHgwZWNWcVhpdHZodUNoYThn?oc=5",
      "date": "2026-11-29T15:49:04+00:00",
      "source": "dbcnews.tv"
-    },
-    {
-     "title": "এমবিবিএস–ডেন্টালে ভর্তিতে আবেদন শুরু, যেভাবে আবেদন করবেন - প্রথম আলো",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tN0w2T0IwemZvMWFFOUd4TnVYbDhNeDRwSFREWFR2elpiNXlCX2lDNmdEdU56SHZZOFYtUmYyRkNRbEx4UUhWc3BUM25jbkFWdWlRdGdZbmt1LXFTMjg5S2tCeWxzNkVB0gF2QVVfeXFMUGV2TEpkZHctUjV5eU5ibTJncFN3N2c1LTdxekRFWXk1dVpFS3k3cE9pNzEyeUdtbEUyWlBCZEJoM2VFUkg2aWxwOU1IOTRqdVlwQ3hab0V1aG80SjVFaUNhckpsaWUySXQ3VklqaEhCbWhudjFOQQ?oc=5",
-     "date": "2026-11-26T08:00:00+00:00",
-     "source": "প্রথম আলো"
     },
     {
      "title": "Rajshahi Board holds views-exchange on HSC supplementary exams ​ - dailycountrytodaybd.com",
@@ -200,6 +205,12 @@
      "source": "Amar Desh"
     },
     {
+     "title": "শিক্ষার্থীদের বৃত্তি দেবে সোনালী ব্যাংক, কারা আবেদন করতে পারবেন - প্রথম আলো",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4WEdFeDg1RFhFMTVKWW4wX3Z0eXFMM3o4Z01kQW84bUZWVTBzZF9fRkZPN3ZTMnJsc2R4QzRfUnJCZGNDNHo0ejVUYVlqSWZETFRhV2hFR3dkZVYtU2NudEhVdzB3MzNwMUVV0gF4QVVfeXFMTnNKdmd0b1V0c1RuV3NVejZYRGVpbFJkZUxHWlFxUEt3cF9DRHVmOGFIa0F6bG9sbWFyVHQxdjY4X1F0TTNzOHdhZEp3QWFBSUJMaU1ackNOVGNxRFphRXdxeWNzU0RJNjRQMDJkaDNLa21IWXMtLVUw?oc=5",
+     "date": "2026-11-09T08:00:00+00:00",
+     "source": "প্রথম আলো"
+    },
+    {
      "title": "চেন্নাইয়ের হাসি এখন আবার অস্ট্রেলিয়ার - bdnews24.com",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82Y2tsSmYxQXVzNHg0bHFvZDI1V25URHkxenR0TDgyVUNSemdvTDhMTTRmaUUzUWVfSHoxN0dwcmRUVFJfcF9WNG9EaVU4djdvOHhmUEthREstZw?oc=5",
      "date": "2026-11-06T08:00:00+00:00",
@@ -210,12 +221,6 @@
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kTEt5SkNnNFh2b3dKVnZoa2lITnpZSG9DZEJ1TVhpSTAwSWJMSVh3c2NldTFNRGhsOUxQQkFUeVdDVmJnU0x6a1JUYllVd1dwa0hN?oc=5",
      "date": "2026-11-06T08:00:00+00:00",
      "source": "Gramer Kagoj News"
-    },
-    {
-     "title": "HSC Exam results : Ataur Rahman Bhuiyan College secures first place in Sonaimuri, 2nd in Noakhali - dailycountrytodaybd.com",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWRXMzJPZENXRkFqeDR4MEJvOU0xdmhfaWpWWmZ3WHUzemtiREtlQ3oyMHk0Y2tHQnk4cjRqclcxbHk3VHFpd3NxNHdERldHTVBmb1FKZTRHYTFMNVlRdldGRXdkUVhpWjdoRUNLX2hsUlYtSUc4cmVuVklsZ1hyQmRVd1A2TVBIR0JpMTJ2dkNHR1ZySXU3d3VSczQ4UmZYRzcxbndMeU1ZeklnVGx5UWhPNVd5dWNPX0hIb3I4Z0xfZEwxZ0FRZ0VJa05XS1ZhOWc?oc=5",
-     "date": "2026-11-03T08:00:00+00:00",
-     "source": "dailycountrytodaybd.com"
     }
    ]
   },
