@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:54:47.722966+00:00",
+ "generated_at": "2026-12-17T01:24:49.528341+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
-     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
-     "match": "strong"
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/",
+     "match": "related"
     },
     {
-     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
-     "url": "https://nctb.gov.bd/",
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/#",
      "match": "related"
     },
     {
@@ -39,6 +39,11 @@
      "match": "related"
     },
     {
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/pages/notices/",
+     "match": "related"
+    },
+    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -46,16 +51,6 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
-     "match": "related"
-    },
-    {
-     "title": "সকল নোটিশ দেখুন",
-     "url": "https://nctb.gov.bd/pages/notices",
-     "match": "related"
-    },
-    {
-     "title": "টেন্ডার নোটিশ",
-     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -151,12 +146,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল ৩১ ডিসেম্বর - The Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mSXhmbG4wRkprcHZLUWJ5U1VzMWNiMHlnQk1YMERHOWE1bHdTa0FfMTlrbUk5SmpXMDlGMldpaWE0cVVyYms4VEdRTWExLVlZSWtwcGU1X1A4eTdqY2g4QXVFLWZoSHhNMFExSUVR?oc=5",
-     "date": "2026-12-10T16:10:00+00:00",
-     "source": "The Business Standard"
-    },
-    {
      "title": "১ ফেব্রুয়ারি থেকে এইচএসসির ফরম পূরণ শুরু - www.pnsnews24.com",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRk4wTGk1VTAxOTZVamIyMjVyeURSSWp4elNQYWNxMnR4S3YyYko0bUhfMGh3cFE2RDg2VzdCeEJCR2VfeUtwaWFCYzRybU1RejlBcUVtSU4zZlU?oc=5",
      "date": "2026-12-10T10:44:00+00:00",
@@ -221,6 +210,12 @@
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kTEt5SkNnNFh2b3dKVnZoa2lITnpZSG9DZEJ1TVhpSTAwSWJMSVh3c2NldTFNRGhsOUxQQkFUeVdDVmJnU0x6a1JUYllVd1dwa0hN?oc=5",
      "date": "2026-11-06T08:00:00+00:00",
      "source": "Gramer Kagoj News"
+    },
+    {
+     "title": "HSC Exam results : Ataur Rahman Bhuiyan College secures first place in Sonaimuri, 2nd in Noakhali - dailycountrytodaybd.com",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWRXMzJPZENXRkFqeDR4MEJvOU0xdmhfaWpWWmZ3WHUzemtiREtlQ3oyMHk0Y2tHQnk4cjRqclcxbHk3VHFpd3NxNHdERldHTVBmb1FKZTRHYTFMNVlRdldGRXdkUVhpWjdoRUNLX2hsUlYtSUc4cmVuVklsZ1hyQmRVd1A2TVBIR0JpMTJ2dkNHR1ZySXU3d3VSczQ4UmZYRzcxbndMeU1ZeklnVGx5UWhPNVd5dWNPX0hIb3I4Z0xfZEwxZ0FRZ0VJa05XS1ZhOWc?oc=5",
+     "date": "2026-11-03T08:00:00+00:00",
+     "source": "dailycountrytodaybd.com"
     }
    ]
   },
@@ -244,7 +239,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
