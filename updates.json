@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T19:42:14.792403+00:00",
+ "generated_at": "2026-12-17T23:35:10.645310+00:00",
  "sources": [
   {
    "id": "nctb",
-   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — r.jina.ai দিয়ে আনা",
+   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://nctb.gov.bd/",
    "status": "ok",
@@ -14,13 +14,18 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬ সাধারণ",
+     "url": "https://nctb.gov.bd/pages/notices/২০২৬-সালের-শিক্ষাবর্ষের-উচ্চ-মাধ্যমিক-ও-সমমান-শ্রেণীর-জন্য-নির্ধারিত-পাঠ্যসূচি-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "উচ্চ মাধ্যমিক",
+     "url": "https://nctb.gov.bd/site/files/e977a7e5-be01-4c42-99ac-bc966d334ae7/-",
+     "match": "strong"
+    },
+    {
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +44,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -52,16 +52,20 @@
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
      "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
+     "match": "related"
     }
    ]
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড)",
+   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "error",
-   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
+   "status": "ok",
    "items": []
   },
   {
@@ -153,10 +157,22 @@
      "source": "Channel i Online"
     },
     {
+     "title": "‘জাহান্নামের আগুনে বসিয়া হাসি পুষ্পের হাসি’ - Channel i Online",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZlQxeWRyTmdVTkVNdGhQVmF4Qzk1b0ljblRoeS00UzNZVzJudkdUaXVvd3BRdDBDeUtyN1BnMWtLVnNTbWZqNTZDYzhqMHppaG9tdjhQZ3doWGc?oc=5",
+     "date": "2026-12-14T18:30:04+00:00",
+     "source": "Channel i Online"
+    },
+    {
      "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাশেও আবেদনের সুযোগ - এখন টিভি",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91a1J2bUtNYWtlam5hc2o1MmxfZXpYamliTnN0SUV4SFRJOFhZYklXRFR4bmJWazZkSEZyalZtdHJTOE95LUJTUTZNZldiNmZ6NnFaYlF5eC1HaHFsbk82b2FZcWcyVlE?oc=5",
      "date": "2026-12-09T09:01:44+00:00",
      "source": "এখন টিভি"
+    },
+    {
+     "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাসেও আবেদনের সুযোগ - Channel 24",
+     "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNYzAtTUNoZWFBMzFQRWlIMzdtS0pPMHF5SGFsVVRxSy1idTYzUTdINlBKUlVCYUhsd3B5bXMxS2VEOS1BdjBMLUpoQUs1b285VDZwRW9BODFFWWhmZDhhTDlFSHlHNFQ2NDExNjVrTXR4WjBYeG5MS3RCLXVtTGZGRzY5MFJXYXFWV1NkWGxhZERnbkpnd28ya3hKZzM3SWVUU0lWdXB1N2h6NENfN2FKSU1iNFJSY3Utb2FucUtHeEljX212d1o0Nm82emxMR2NYM014VV9TSy1PN25QdFBRT21EbFhMaXJZU2tJTGxreUplcTRTclR5RFJZRjRtUEdXTF93a1hiLTJsQV9odFg0NjRjdmVqa3JRZ1pNNDBEaC1lcXdfblIzTVpkQnVIRGFUYWQwTWhjeF8yOXRNdW5FQ1FEWmsyeXF1NVdFZU93U19FLUJKb0dvYWo2ZnZrb2VXUXZEZE54T0QzbE54Y0l2R01pQlpjV3oyM0FGV1ZiQmpaN1JXWklXYW9fQkM4UWVsODJiU2Fram9vUDJ6OFE5TFRfcFlHVmRaU2pGcVhjZTdPZ1BzUlZNRlpSZHJSRGVTUldTR3RQMndrQTlJYXZGR3pMZkNmbEhhM1IxM1hnU3VySFJMUzh0QXBCMmdsdEdJOUtFLW5ZdXJKSzRBcm5sQ1pzek4wVEJ3Q0diSGw1REdObWVSWkU0QkZXbFljeWdiV3VraUtOV3VhazhaOWYyZlZJOVlBbXFHYVBSbllEaTA5LWRRU0VEYUVGZnVoQWtlaHRNVEIwanBlaFJFblZ4TkU1VzZIdURVOEtYUjI2eFYxWHc?oc=5",
+     "date": "2026-12-09T08:00:00+00:00",
+     "source": "Channel 24"
     },
     {
      "title": "সোহরাওয়ার্দী কলেজ শিক্ষার্থীকে হেনস্তা, দুই বাস আটক - agrajatrapratidin.com",
@@ -205,18 +221,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcU9XRFpvSFdJMzJHMDZiUlBYX0dCSjhGR1N6S1FjR0pJVWdPR3hPVW1JM1JWb2dyTkJYVHV2NDJkU2ZHM1p0VEhrTklRTm5ybUhxamRTOU9RR0U?oc=5",
      "date": "2026-11-23T08:00:00+00:00",
      "source": "www.pnsnews24.com"
-    },
-    {
-     "title": "HSC Board Challenge Result 2026: রেজাল্ট দেখুন এক ক্লিকে - Binodon69",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Kckhza1FxQi14UHBheWZfYzU3aVNZc0Ytcy1rNEUwV1ljVmwzYktmQVREeWxybnVUc2NwdFhObXg4Y0VBWGdkRkZQc25yT2cwN1dtdXNRN0JKX29lS3p1eUpB?oc=5",
-     "date": "2026-11-23T08:00:00+00:00",
-     "source": "Binodon69"
-    },
-    {
-     "title": "বাকশিল্পাঙ্গনের নতুন সভাপতি হাসিব বিল্লাহ, সাধারণ সম্পাদক নূৎফা - Amar Desh",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQjJRVWp3ZWRiN0dlODFNMDNTd1BkdGVJbjVWalQtbV91Uks1MWQ1aFpndDZjeVA1ZmVGcU1YaWhpeEMwT2FscWJYN0JoRnZodGk2UUNnY3JEZ0VkZnpV0gFkQVVfeXFMTVFwY0J5dV9RV2NubV9xOGNFNXNFdWc5TzJYdVBudkt2V0ZxemljeVhmc2ZjcTdXQ2IxendQMDlzd1FwZHVZajk1UjdTdmFWclM0UkJXTXhGSEZuT2twWmlhSHljVA?oc=5",
-     "date": "2026-11-21T08:00:00+00:00",
-     "source": "Amar Desh"
     }
    ]
   },
