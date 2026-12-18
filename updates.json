@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T19:43:22.593903+00:00",
+ "generated_at": "2026-12-18T23:38:02.280441+00:00",
  "sources": [
   {
    "id": "nctb",
-   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
+   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — r.jina.ai দিয়ে আনা",
    "kind": "official",
    "url": "https://nctb.gov.bd/",
    "status": "ok",
@@ -14,8 +14,8 @@
      "match": "strong"
     },
     {
-     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬ সাধারণ",
-     "url": "https://nctb.gov.bd/pages/notices/২০২৬-সালের-শিক্ষাবর্ষের-উচ্চ-মাধ্যমিক-ও-সমমান-শ্রেণীর-জন্য-নির্ধারিত-পাঠ্যসূচি-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
+     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
      "match": "strong"
     },
     {
@@ -193,6 +193,12 @@
      "source": "dbcnews.tv"
     },
     {
+     "title": "Over 100 colleges served show-cause notices over low HSC pass rates - dailycountrytodaybd.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3RGcXRjYkpXbHdhdUpwVUxfYkNlR05vTElMMndhdnRkcktRbm9ydWduWkt4a0t1Z0tzSmNQVUJ4d0N4ME5sR3JxSHNjSlRnMDRrSVgtSXYxRTI5SVRUNnQzM2VNbUhmaHNGZGVjVUpVUXJCZmJKbU9URUFFSW91c1RicGx1bVN2a2toUUhUQTJ5TDc2UzlJcFRWRjZsRlVSQ3c2ekVpUGd1X1A5?oc=5",
+     "date": "2026-11-29T08:00:00+00:00",
+     "source": "dailycountrytodaybd.com"
+    },
+    {
      "title": "জানুয়ারির আগেই বই পাবে শিক্ষার্থীরা, ২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার - কালের কণ্ঠ",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVXFzYXhXMXVJdkh5dnFJVVFfdWQ1Y2lmTzZGYmtGejIwSVp0WEF2ZEZpUFVSTlFnQm5DNDFqVGJKcFhxbHpXUGs5dDBySTJxeDRYVjR5WGp0bUk1blp3N3JoQ0piVkpyRVl0VVdmYUhjUnBBY3c?oc=5",
      "date": "2026-11-29T08:00:00+00:00",
@@ -215,12 +221,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMGotejE3VlZtX0lVdEd5LWN0NFdWNkhMOTVCaWtyYTh4VXB2cElUTVpGM0xFZDc2N20zWVBsVGtCeklqU1VJbEtLRjZqWVBhWlplcUxKUzNYUW8?oc=5",
      "date": "2026-11-25T08:00:00+00:00",
      "source": "শিক্ষক বাতায়ন"
-    },
-    {
-     "title": "এইচএসসি খাতা পুনর্নিরীক্ষণের ফল প্রকাশ আজ - www.pnsnews24.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcU9XRFpvSFdJMzJHMDZiUlBYX0dCSjhGR1N6S1FjR0pJVWdPR3hPVW1JM1JWb2dyTkJYVHV2NDJkU2ZHM1p0VEhrTklRTm5ybUhxamRTOU9RR0U?oc=5",
-     "date": "2026-11-23T08:00:00+00:00",
-     "source": "www.pnsnews24.com"
     }
    ]
   },
