@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T11:12:23.362432+00:00",
+ "generated_at": "2026-12-18T19:43:22.593903+00:00",
  "sources": [
   {
    "id": "nctb",
-   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — r.jina.ai দিয়ে আনা",
+   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://nctb.gov.bd/",
    "status": "ok",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬ সাধারণ",
+     "url": "https://nctb.gov.bd/pages/notices/২০২৬-সালের-শিক্ষাবর্ষের-উচ্চ-মাধ্যমিক-ও-সমমান-শ্রেণীর-জন্য-নির্ধারিত-পাঠ্যসূচি-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +39,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -51,6 +46,16 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
+     "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
+     "match": "related"
+    },
+    {
+     "title": "টেন্ডার নোটিশ",
+     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -152,10 +157,10 @@
      "source": "Channel i Online"
     },
     {
-     "title": "‘জাহান্নামের আগুনে বসিয়া হাসি পুষ্পের হাসি’ - Channel i Online",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZlQxeWRyTmdVTkVNdGhQVmF4Qzk1b0ljblRoeS00UzNZVzJudkdUaXVvd3BRdDBDeUtyN1BnMWtLVnNTbWZqNTZDYzhqMHppaG9tdjhQZ3doWGc?oc=5",
-     "date": "2026-12-14T18:30:04+00:00",
-     "source": "Channel i Online"
+     "title": "মারুতি হাসলার (Maruti Hustler) লঞ্চের তারিখ, দাম, ফিচার্স - MotorOctane",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QcFEzUDZIWUZPQUYyZ0I3M2RublMwbmQySllVTHJZTnluTGVjaWlsZHR1eEpVcGJvNFF1ejNCVDNJbXlxTWlzUmdPZklvUUFwaW4tLVhR?oc=5",
+     "date": "2026-12-15T08:00:00+00:00",
+     "source": "MotorOctane"
     },
     {
      "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাশেও আবেদনের সুযোগ - এখন টিভি",
