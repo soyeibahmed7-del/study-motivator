@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T23:35:10.645310+00:00",
+ "generated_at": "2026-12-18T05:09:04.499980+00:00",
  "sources": [
   {
    "id": "nctb",
-   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
+   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — r.jina.ai দিয়ে আনা",
    "kind": "official",
    "url": "https://nctb.gov.bd/",
    "status": "ok",
@@ -14,18 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬ সাধারণ",
-     "url": "https://nctb.gov.bd/pages/notices/২০২৬-সালের-শিক্ষাবর্ষের-উচ্চ-মাধ্যমিক-ও-সমমান-শ্রেণীর-জন্য-নির্ধারিত-পাঠ্যসূচি-2yvrhr-6abf70ae2e520f8fc8858d74",
-     "match": "strong"
-    },
-    {
-     "title": "উচ্চ মাধ্যমিক",
-     "url": "https://nctb.gov.bd/site/files/e977a7e5-be01-4c42-99ac-bc966d334ae7/-",
-     "match": "strong"
-    },
-    {
-     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "title": "শিক্ষাক্রম",
      "url": "https://nctb.gov.bd/",
+     "match": "related"
+    },
+    {
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/#",
      "match": "related"
     },
     {
@@ -44,6 +39,11 @@
      "match": "related"
     },
     {
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/pages/notices/",
+     "match": "related"
+    },
+    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -51,11 +51,6 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
-     "match": "related"
-    },
-    {
-     "title": "সকল নোটিশ দেখুন",
-     "url": "https://nctb.gov.bd/pages/notices",
      "match": "related"
     }
    ]
@@ -244,7 +239,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
