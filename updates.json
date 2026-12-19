@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:42:05.380218+00:00",
+ "generated_at": "2026-12-19T19:05:26.121373+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
-     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
-     "match": "strong"
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/",
+     "match": "related"
     },
     {
-     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
-     "url": "https://nctb.gov.bd/",
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/#",
      "match": "related"
     },
     {
@@ -39,6 +39,11 @@
      "match": "related"
     },
     {
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/pages/notices/",
+     "match": "related"
+    },
+    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -46,16 +51,6 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
-     "match": "related"
-    },
-    {
-     "title": "সকল নোটিশ দেখুন",
-     "url": "https://nctb.gov.bd/pages/notices",
-     "match": "related"
-    },
-    {
-     "title": "টেন্ডার নোটিশ",
-     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -157,6 +152,12 @@
      "source": "Channel i Online"
     },
     {
+     "title": "মারুতি হাসলার (Maruti Hustler) লঞ্চের তারিখ, দাম, ফিচার্স - MotorOctane",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QcFEzUDZIWUZPQUYyZ0I3M2RublMwbmQySllVTHJZTnluTGVjaWlsZHR1eEpVcGJvNFF1ejNCVDNJbXlxTWlzUmdPZklvUUFwaW4tLVhR?oc=5",
+     "date": "2026-12-15T08:00:00+00:00",
+     "source": "MotorOctane"
+    },
+    {
      "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাশেও আবেদনের সুযোগ - এখন টিভি",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91a1J2bUtNYWtlam5hc2o1MmxfZXpYamliTnN0SUV4SFRJOFhZYklXRFR4bmJWazZkSEZyalZtdHJTOE95LUJTUTZNZldiNmZ6NnFaYlF5eC1HaHFsbk82b2FZcWcyVlE?oc=5",
      "date": "2026-12-09T09:01:44+00:00",
@@ -215,12 +216,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMGotejE3VlZtX0lVdEd5LWN0NFdWNkhMOTVCaWtyYTh4VXB2cElUTVpGM0xFZDc2N20zWVBsVGtCeklqU1VJbEtLRjZqWVBhWlplcUxKUzNYUW8?oc=5",
      "date": "2026-11-25T08:00:00+00:00",
      "source": "শিক্ষক বাতায়ন"
-    },
-    {
-     "title": "এইচএসসি খাতা পুনর্নিরীক্ষণের ফল প্রকাশ আজ - www.pnsnews24.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcU9XRFpvSFdJMzJHMDZiUlBYX0dCSjhGR1N6S1FjR0pJVWdPR3hPVW1JM1JWb2dyTkJYVHV2NDJkU2ZHM1p0VEhrTklRTm5ybUhxamRTOU9RR0U?oc=5",
-     "date": "2026-11-23T08:00:00+00:00",
-     "source": "www.pnsnews24.com"
     }
    ]
   },
