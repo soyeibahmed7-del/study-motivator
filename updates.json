@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:48:44.442891+00:00",
+ "generated_at": "2026-12-23T05:52:15.736867+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
+     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +39,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -51,6 +46,16 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
+     "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
+     "match": "related"
+    },
+    {
+     "title": "টেন্ডার নোটিশ",
+     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -146,18 +151,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "চ্যানেল আই-দীপ্ত টিভি ফাইনাল মহারণ: শেষ হাসি কার? - Channel i Online",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsdWZsRlY0MEExZml5VjdtZ3NqMC1ueUxRbW1QWEtKME16Rmlzakc5M2ttb3hwazZEZWR3azcwUTllMjg4YmZRMGNWV19PYUEzYUFIb3NReHdiVUZ0NmZSdkpYVUJRRHZ4UU1UcHJXQmY3RjZGdUhwOWRyeE8?oc=5",
-     "date": "2026-12-17T08:02:03+00:00",
-     "source": "Channel i Online"
-    },
-    {
-     "title": "১ ফেব্রুয়ারি থেকে এইচএসসির ফরম পূরণ শুরু - www.pnsnews24.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRk4wTGk1VTAxOTZVamIyMjVyeURSSWp4elNQYWNxMnR4S3YyYko0bUhfMGh3cFE2RDg2VzdCeEJCR2VfeUtwaWFCYzRybU1RejlBcUVtSU4zZlU?oc=5",
-     "date": "2026-12-10T08:00:00+00:00",
-     "source": "www.pnsnews24.com"
-    },
-    {
      "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাসেও আবেদনের সুযোগ - Channel 24",
      "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNYzAtTUNoZWFBMzFQRWlIMzdtS0pPMHF5SGFsVVRxSy1idTYzUTdINlBKUlVCYUhsd3B5bXMxS2VEOS1BdjBMLUpoQUs1b285VDZwRW9BODFFWWhmZDhhTDlFSHlHNFQ2NDExNjVrTXR4WjBYeG5MS3RCLXVtTGZGRzY5MFJXYXFWV1NkWGxhZERnbkpnd28ya3hKZzM3SWVUU0lWdXB1N2h6NENfN2FKSU1iNFJSY3Utb2FucUtHeEljX212d1o0Nm82emxMR2NYM014VV9TSy1PN25QdFBRT21EbFhMaXJZU2tJTGxreUplcTRTclR5RFJZRjRtUEdXTF93a1hiLTJsQV9odFg0NjRjdmVqa3JRZ1pNNDBEaC1lcXdfblIzTVpkQnVIRGFUYWQwTWhjeF8yOXRNdW5FQ1FEWmsyeXF1NVdFZU93U19FLUJKb0dvYWo2ZnZrb2VXUXZEZE54T0QzbE54Y0l2R01pQlpjV3oyM0FGV1ZiQmpaN1JXWklXYW9fQkM4UWVsODJiU2Fram9vUDJ6OFE5TFRfcFlHVmRaU2pGcVhjZTdPZ1BzUlZNRlpSZHJSRGVTUldTR3RQMndrQTlJYXZGR3pMZkNmbEhhM1IxM1hnU3VySFJMUzh0QXBCMmdsdEdJOUtFLW5ZdXJKSzRBcm5sQ1pzek4wVEJ3Q0diSGw1REdObWVSWkU0QkZXbFljeWdiV3VraUtOV3VhazhaOWYyZlZJOVlBbXFHYVBSbllEaTA5LWRRU0VEYUVGZnVoQWtlaHRNVEIwanBlaFJFblZ4TkU1VzZIdURVOEtYUjI2eFYxWHc?oc=5",
      "date": "2026-12-09T08:00:00+00:00",
@@ -174,12 +167,6 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa19YNkd3al8zN2NGd2UyWUN0LTAzekFsbTVXOHNhN1I4NGx1V3NXbE1LdXVRTnZwcTR4MVFFSTFkb3VGcVJWLU9mTkFvZ2RCR2VCaURTaDZGbzZEM3A2czJJRGZIcFdX0gF2QVVfeXFMTU5BbHl0NGlrMHFTZlJfcFdHN3VMc2tUS0c4Rzh2bnppZWtVMktoSGhSckptR091TTJPVFNiSUR1Q1hVdkg3QVBFUXV1aDZsN0d3WDlYUkt5NHE0amZNZzdlVDNuZkgxNjhHSjdyT2luQ0NEbEZOZw?oc=5",
      "date": "2026-12-02T08:00:00+00:00",
      "source": "প্রথম আলো"
-    },
-    {
-     "title": "এইচএসসি সাপ্লিমেন্টারির প্রথমদিনে অনুপস্থিত ৪৩১৩, বহিষ্কার ২২ পরীক্ষার্থী - The Daily Campus",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tOFpWT3pXX0tOLWtiRWV3SDQxaGNCeW9ja3lnZXdYalBSTk8xaExtVzktR19sSmVnS2dSMGFBR19DVFM3UHktV0Ewc0tQXzBOQnBjaTV1eUE0RlHSAWBBVV95cUxQdUVhem4tdDF5ZFhsb3BvMzN5a3dMV28tTlhZUVdJcnlXbzNEUnBsd1gxQi1ZMmt3T3NQU0lQbHlrd2pxUE1uME5hT285X2JQeE16dU9CTmN0MmJpVXNNemE?oc=5",
-     "date": "2026-12-01T08:00:00+00:00",
-     "source": "The Daily Campus"
     },
     {
      "title": "কাল শুরু হচ্ছে এইচএসসি ও সমমানের সাপ্লিমেন্টারি পরীক্ষা - বাংলা টেলিগ্রাফ",
@@ -212,10 +199,28 @@
      "source": "শিক্ষক বাতায়ন"
     },
     {
-     "title": "এমবিবিএস–ডেন্টালে ভর্তিতে আবেদন শুরু, যেভাবে আবেদন করবেন - প্রথম আলো",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tN0w2T0IwemZvMWFFOUd4TnVYbDhNeDRwSFREWFR2elpiNXlCX2lDNmdEdU56SHZZOFYtUmYyRkNRbEx4UUhWc3BUM25jbkFWdWlRdGdZbmt1LXFTMjg5S2tCeWxzNkVB0gF2QVVfeXFMUGV2TEpkZHctUjV5eU5ibTJncFN3N2c1LTdxekRFWXk1dVpFS3k3cE9pNzEyeUdtbEUyWlBCZEJoM2VFUkg2aWxwOU1IOTRqdVlwQ3hab0V1aG80SjVFaUNhckpsaWUySXQ3VklqaEhCbWhudjFOQQ?oc=5",
-     "date": "2026-11-25T08:00:00+00:00",
-     "source": "প্রথম আলো"
+     "title": "HSC Board Challenge Result 2026: রেজাল্ট দেখুন এক ক্লিকে - Binodon69",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Kckhza1FxQi14UHBheWZfYzU3aVNZc0Ytcy1rNEUwV1ljVmwzYktmQVREeWxybnVUc2NwdFhObXg4Y0VBWGdkRkZQc25yT2cwN1dtdXNRN0JKX29lS3p1eUpB?oc=5",
+     "date": "2026-11-23T08:00:00+00:00",
+     "source": "Binodon69"
+    },
+    {
+     "title": "এইচএসসি খাতা পুনর্নিরীক্ষণের ফল প্রকাশ আজ - www.pnsnews24.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcU9XRFpvSFdJMzJHMDZiUlBYX0dCSjhGR1N6S1FjR0pJVWdPR3hPVW1JM1JWb2dyTkJYVHV2NDJkU2ZHM1p0VEhrTklRTm5ybUhxamRTOU9RR0U?oc=5",
+     "date": "2026-11-22T08:00:00+00:00",
+     "source": "www.pnsnews24.com"
+    },
+    {
+     "title": "Punctuation & Capitalization SSC 2027 & 2028 | 9 -10 English 2nd Paper | Board Questions Analysis - YouTube",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVa2VxZkVoLXRmaHIyLWtyaDNSTmxWOG1tdGtFSlo4d1NLZjFPazBjLXd5cEUxbkxEOGQ1NmFCR0hyVXlVc2xBN0xrWS0yZERzcTM4cnYtYmloUXU5?oc=5",
+     "date": "2026-11-19T08:00:00+00:00",
+     "source": "YouTube"
+    },
+    {
+     "title": "প্রকাশিত হতে চলেছে মাধ্যমিক ও উচ্চমাধ্যমিক পরীক্ষার রুটিন #shorts #Madhyamik #HSExam #ExamRoutine #EducationNews - Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxNMHdfRWJHeHlycTlYUWNrUkg4WmQxYXJqb0dzSDY2cnp1blhrNkxIa2gwaTVESUhtZ0Y5MGd4TGNYaG9DaG8ydkNIWnBkcml5cjZBbV9PUTBvQzFWRFZmNGpZYVdYQWFXOG9VZ29XWERqZG9mSjBaeHdCTnlETDNYbkZKYmFpZjUtdlM4MFMzT2JidjRvWnU1M2ZSR3BLX2VtYkhsVWkwQS1BV0JCb082M2lqem05bGktS2xIdkUxakRUNXc0NmdneGJ3aDZqM1c1QmdTbGs1NTd5bUFwT3FuYmdJMkJLanFONTlLdnM2eGlMTW5aSm5jalRKckV5M1lLbFMzaXd2c3ljYUFZS1JSWnV2OXhDWm1xNEstYml1amgwLWFUejNUUFR1Y2ZFMkhjMVA5dzFYUU9wTnVuSGxMejdvNXpOZ2N3S0I2b19vZDF2Y0tnSkxHX3AwYjlkMWtGeG5idDhkbHBLODFHdmhmZHNyRHN0d1VmZW9xOTcxcGNsdWZIOGVmWU9xNkNGRFhNSEN2V0dOdHBDalJZbUxWdnMwZVBJaV9FcHJ0OHVQRHhHVG5BZk9WRml3a3VONDNURzdHUEY2MXhQLTZxMnFYbk5ZRGtPai1yQ0p6ZzhQd0ZCTzhNY1RVVmlQMWdIYWRvcW5WRnpCOThGWE1zSE4weUxNd2FTRXVEUHU5UVFhMzVYSXpyZS1BcHZKamthRm8zdWJlR3N3XzZudElYdVNPeXJNQUpxZFBzeWFKc0ROVFh0eUN5NFdVTDRjU1hlZmZjR0hSMnJldjc4RDVBN3hZcmRuZUdHTlRIZWlraWVBR0ZUUEh2SERpbVJDaktaNnZLN1N6WThYVWk2NWhlYmVFY3ZxLUFtQUdhNkVSWmEzc3RqLTBYVGNzZkZrMFVYX2lxZVdxT3dLTzZkXzVFMl9mUmJFVEE5WHVzcjdlMUFxNkgtTlVtNnJ6YkdIMWVYanBDcDZ2N2VXNUZjRkNLc0xr?oc=5",
+     "date": "2026-11-19T08:00:00+00:00",
+     "source": "Facebook"
     }
    ]
   },
@@ -239,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-23",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
