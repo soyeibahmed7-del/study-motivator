@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:52:15.736867+00:00",
+ "generated_at": "2026-12-23T17:12:33.230553+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
-     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
-     "match": "strong"
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/",
+     "match": "related"
     },
     {
-     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
-     "url": "https://nctb.gov.bd/",
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/#",
      "match": "related"
     },
     {
@@ -39,6 +39,11 @@
      "match": "related"
     },
     {
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/pages/notices/",
+     "match": "related"
+    },
+    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -46,16 +51,6 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
-     "match": "related"
-    },
-    {
-     "title": "সকল নোটিশ দেখুন",
-     "url": "https://nctb.gov.bd/pages/notices",
-     "match": "related"
-    },
-    {
-     "title": "টেন্ডার নোটিশ",
-     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -151,6 +146,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "এসএসসি বাংলা ১ম পত্র সাজেশন ২০২৭-২৮ (১০০ নম্ভরের প্রস্তুতি PDF) - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1lTRVVxY3EzOEdxTGFuT1JNU0JQbkt6Y1B1OTJySGpkcHRvTmJTZTA1QXJ6Qm55eFZpMXh5Smlxb3FJQm84cldGR2xxNjZCSmNtUll6MU0xcEd2blBkTDhrYVFGaWZKQTZaQnN5U2wzLTRtaVdtdEZZWml2WWtfVUc4WHZicHVNV29IaWwxVnpRdw?oc=5",
+     "date": "2026-12-23T09:43:00+00:00",
+     "source": "Education Blog"
+    },
+    {
      "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাসেও আবেদনের সুযোগ - Channel 24",
      "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNYzAtTUNoZWFBMzFQRWlIMzdtS0pPMHF5SGFsVVRxSy1idTYzUTdINlBKUlVCYUhsd3B5bXMxS2VEOS1BdjBMLUpoQUs1b285VDZwRW9BODFFWWhmZDhhTDlFSHlHNFQ2NDExNjVrTXR4WjBYeG5MS3RCLXVtTGZGRzY5MFJXYXFWV1NkWGxhZERnbkpnd28ya3hKZzM3SWVUU0lWdXB1N2h6NENfN2FKSU1iNFJSY3Utb2FucUtHeEljX212d1o0Nm82emxMR2NYM014VV9TSy1PN25QdFBRT21EbFhMaXJZU2tJTGxreUplcTRTclR5RFJZRjRtUEdXTF93a1hiLTJsQV9odFg0NjRjdmVqa3JRZ1pNNDBEaC1lcXdfblIzTVpkQnVIRGFUYWQwTWhjeF8yOXRNdW5FQ1FEWmsyeXF1NVdFZU93U19FLUJKb0dvYWo2ZnZrb2VXUXZEZE54T0QzbE54Y0l2R01pQlpjV3oyM0FGV1ZiQmpaN1JXWklXYW9fQkM4UWVsODJiU2Fram9vUDJ6OFE5TFRfcFlHVmRaU2pGcVhjZTdPZ1BzUlZNRlpSZHJSRGVTUldTR3RQMndrQTlJYXZGR3pMZkNmbEhhM1IxM1hnU3VySFJMUzh0QXBCMmdsdEdJOUtFLW5ZdXJKSzRBcm5sQ1pzek4wVEJ3Q0diSGw1REdObWVSWkU0QkZXbFljeWdiV3VraUtOV3VhazhaOWYyZlZJOVlBbXFHYVBSbllEaTA5LWRRU0VEYUVGZnVoQWtlaHRNVEIwanBlaFJFblZ4TkU1VzZIdURVOEtYUjI2eFYxWHc?oc=5",
      "date": "2026-12-09T08:00:00+00:00",
@@ -215,12 +216,6 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVa2VxZkVoLXRmaHIyLWtyaDNSTmxWOG1tdGtFSlo4d1NLZjFPazBjLXd5cEUxbkxEOGQ1NmFCR0hyVXlVc2xBN0xrWS0yZERzcTM4cnYtYmloUXU5?oc=5",
      "date": "2026-11-19T08:00:00+00:00",
      "source": "YouTube"
-    },
-    {
-     "title": "প্রকাশিত হতে চলেছে মাধ্যমিক ও উচ্চমাধ্যমিক পরীক্ষার রুটিন #shorts #Madhyamik #HSExam #ExamRoutine #EducationNews - Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxNMHdfRWJHeHlycTlYUWNrUkg4WmQxYXJqb0dzSDY2cnp1blhrNkxIa2gwaTVESUhtZ0Y5MGd4TGNYaG9DaG8ydkNIWnBkcml5cjZBbV9PUTBvQzFWRFZmNGpZYVdYQWFXOG9VZ29XWERqZG9mSjBaeHdCTnlETDNYbkZKYmFpZjUtdlM4MFMzT2JidjRvWnU1M2ZSR3BLX2VtYkhsVWkwQS1BV0JCb082M2lqem05bGktS2xIdkUxakRUNXc0NmdneGJ3aDZqM1c1QmdTbGs1NTd5bUFwT3FuYmdJMkJLanFONTlLdnM2eGlMTW5aSm5jalRKckV5M1lLbFMzaXd2c3ljYUFZS1JSWnV2OXhDWm1xNEstYml1amgwLWFUejNUUFR1Y2ZFMkhjMVA5dzFYUU9wTnVuSGxMejdvNXpOZ2N3S0I2b19vZDF2Y0tnSkxHX3AwYjlkMWtGeG5idDhkbHBLODFHdmhmZHNyRHN0d1VmZW9xOTcxcGNsdWZIOGVmWU9xNkNGRFhNSEN2V0dOdHBDalJZbUxWdnMwZVBJaV9FcHJ0OHVQRHhHVG5BZk9WRml3a3VONDNURzdHUEY2MXhQLTZxMnFYbk5ZRGtPai1yQ0p6ZzhQd0ZCTzhNY1RVVmlQMWdIYWRvcW5WRnpCOThGWE1zSE4weUxNd2FTRXVEUHU5UVFhMzVYSXpyZS1BcHZKamthRm8zdWJlR3N3XzZudElYdVNPeXJNQUpxZFBzeWFKc0ROVFh0eUN5NFdVTDRjU1hlZmZjR0hSMnJldjc4RDVBN3hZcmRuZUdHTlRIZWlraWVBR0ZUUEh2SERpbVJDaktaNnZLN1N6WThYVWk2NWhlYmVFY3ZxLUFtQUdhNkVSWmEzc3RqLTBYVGNzZkZrMFVYX2lxZVdxT3dLTzZkXzVFMl9mUmJFVEE5WHVzcjdlMUFxNkgtTlVtNnJ6YkdIMWVYanBDcDZ2N2VXNUZjRkNLc0xr?oc=5",
-     "date": "2026-11-19T08:00:00+00:00",
-     "source": "Facebook"
     }
    ]
   },
