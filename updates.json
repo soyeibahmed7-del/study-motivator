@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:12:33.230553+00:00",
+ "generated_at": "2026-12-24T00:13:06.368564+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
+     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +39,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -51,6 +46,16 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
+     "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
+     "match": "related"
+    },
+    {
+     "title": "টেন্ডার নোটিশ",
+     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -146,6 +151,54 @@
    "status": "ok",
    "items": [
     {
+     "title": "এসএসসি সাধারণ গণিত সাজেশন ২০২৭-২৮ (১০০ নম্বরের প্রস্তুতি PDF) - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXZwbHRrb1dfVmphYUpuQl8yQUlfNmhsT3kzNDZNb05uR0owRTVOX0tFa0NzeE93UjBGN01MbGZXSUxTREhlQkE1NE9aa29ZSlROSndOTXkwNzRJUlZqTXpvcU5uQjVINVMwZEdJbzE4ZldmUUpaVVlWeGliNjBwamJrNmQxREdaRGNKdg?oc=5",
+     "date": "2026-12-23T20:46:00+00:00",
+     "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি অর্থনীতি সাজেশন ২০২৭-২৮ PDF | ১০০ নম্বরের প্রস্তুতি - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDZLTFBvdUIyZkNLMkhFdG9CSldLYklvTk5VR0pHVi02ZWFCY2hHNmJ0bTY0OHJOS2g0bXFxRG5KNVc1UUtvUE50ckF5Sm15NU9QcndmZGZOcGc5U2lKd2RWZUNCQUdWSXlabzZMM0JfNWhGYm9fblkyUE1yNkNaRnU5WEVocklX?oc=5",
+     "date": "2026-12-23T20:39:00+00:00",
+     "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা সাজেশন ২০২৭-২৮ PDF | ১০০ নম্বরের প্রস্তুতি - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYjhfVm1wSjZzLVdwTUUwZFVFa3FIY1lSd0JXQzRZOWdTY2tzdHRQZUs5c0xEVkNIblVwd2x3Y09vb1QyQjZiMXc3TExobXBhYU91MzlJUEpJZG1zN2VWQTZDOTBHRTNidmJidVB0VlRtZ3ZzdzhpQWl5Rlh0eDZYYWlyTWVZMUpETWFyaHB0cmgwN2tEaHZRR1ZRVHh0LVFPSlRDdE9YRTltaHFOWjgzbDJGamtXUWM?oc=5",
+     "date": "2026-12-23T20:36:00+00:00",
+     "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি বাংলাদেশ ও বিশ্বপরিচয় সাজেশন ২০২৭-২৮ PDF | ১০০ নম্বরের প্রস্তুতি - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajNVaHVIQVdlU1ZsVGZfZmhHell0ZUQwTHpualBwdjVLYjhJRzJEb3VzVTh4eEpnbFhRQWF0SU9iLW14LUUwb01Jb1ZENGpXbWd1bW5HdzZKZnpWTHIzOExCX3RmMWVYMWFNcW1CVFBQWmg5OUNHakttN2NPcU01VDRnLW9aZEVwVjJqejFzNzFkTjQ1cmEyeDgxSW81dw?oc=5",
+     "date": "2026-12-23T20:26:00+00:00",
+     "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি পৌরনীতি ও নাগরিকতা সাজেশন ২০২৭-২৮ PDF | ১০০ নম্বর প্রস্তুতি - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oY1pYWlpBMUcydk5lQkdvRUhhR2l4em9CYVVEblEtUGxSTTdTbzJLOTM5bWhTd1hEZkFlYWV3UmJMU18wZDU5c2U2OE9UUEpBMzFtTTMyZkpfUnhLczdhdGhPT1FncC03bXRaci16MjA4dHBHT0ZRYjI4ckh6YXc?oc=5",
+     "date": "2026-12-23T20:23:00+00:00",
+     "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি জীববিজ্ঞান সাজেশন ২০২৭-২৮ (১০০ নম্ভরের প্রস্তুতি PDF) - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ibE5mV015aTFwU0V1eXZyd0FTUTExNDJsck1sRENNX1hiLTZ0VjRDdkxRTkpONzRRQS1YNzc0RUhXYmQyR3daT3B5cHpLR05ScmdscEJiS09aaDhuOWhUckw4aFktaE5qeUE?oc=5",
+     "date": "2026-12-23T20:10:00+00:00",
+     "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি হিসাববিজ্ঞান সাজেশন ২০২৭-২৮ (১০০ নম্বরের প্রস্তুতি PDF) - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVVHLUY0bW9xYTdBR3JyX3hCTi1CaE5yc3lRSjh0UGZXUzBkckZ5M2xjSDc0NDJFM2JIa1ZJX3d5THE5b3FzbWkzUU1Bb2VVZXF1bkZDUVljdEZmT3ZHM19FaTdEd1FxUExfUUxnRi1XQ2QwRFpFNzBSYXJkcF9HaGxzNk54bG9pSUE?oc=5",
+     "date": "2026-12-23T20:06:00+00:00",
+     "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি ফিন্যান্স ও ব্যাংকিং সাজেশন ২০২৭-২৮ (১০০ নম্বরের প্রস্তুতি PDF) - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMDdMNE1LR19uMmJyZ2dFREkybTFwQ2RtaUZxaVMyeERiYVJLNGI5V18tSnkwc2hoano5YVZjWUh0dDAweWFZYm54eU16blJYMl9XVmk4Z21ad05mUF9yaVdHZFJOVnZwVWQyNk5GVkhDbWtCcEctU2RJN2RLSUlmeXRkWTlUeVVqanFCUS1EeHI?oc=5",
+     "date": "2026-12-23T20:02:00+00:00",
+     "source": "Education Blog"
+    },
+    {
      "title": "এসএসসি বাংলা ১ম পত্র সাজেশন ২০২৭-২৮ (১০০ নম্ভরের প্রস্তুতি PDF) - Education Blog",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1lTRVVxY3EzOEdxTGFuT1JNU0JQbkt6Y1B1OTJySGpkcHRvTmJTZTA1QXJ6Qm55eFZpMXh5Smlxb3FJQm84cldGR2xxNjZCSmNtUll6MU0xcEd2blBkTDhrYVFGaWZKQTZaQnN5U2wzLTRtaVdtdEZZWml2WWtfVUc4WHZicHVNV29IaWwxVnpRdw?oc=5",
      "date": "2026-12-23T09:43:00+00:00",
@@ -168,54 +221,6 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa19YNkd3al8zN2NGd2UyWUN0LTAzekFsbTVXOHNhN1I4NGx1V3NXbE1LdXVRTnZwcTR4MVFFSTFkb3VGcVJWLU9mTkFvZ2RCR2VCaURTaDZGbzZEM3A2czJJRGZIcFdX0gF2QVVfeXFMTU5BbHl0NGlrMHFTZlJfcFdHN3VMc2tUS0c4Rzh2bnppZWtVMktoSGhSckptR091TTJPVFNiSUR1Q1hVdkg3QVBFUXV1aDZsN0d3WDlYUkt5NHE0amZNZzdlVDNuZkgxNjhHSjdyT2luQ0NEbEZOZw?oc=5",
      "date": "2026-12-02T08:00:00+00:00",
      "source": "প্রথম আলো"
-    },
-    {
-     "title": "কাল শুরু হচ্ছে এইচএসসি ও সমমানের সাপ্লিমেন্টারি পরীক্ষা - বাংলা টেলিগ্রাফ",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaU295S0JJejIxNlEtUGNibjJOMDZxVHVPVVpuYWs4U0g4WUMzcmZ4Qkk5cF9FM0hVejV1NGZucEJEM2Z3aXpjSllDMHVKUTJkbVZhbGNRMUVqQQ?oc=5",
-     "date": "2026-11-30T08:00:00+00:00",
-     "source": "বাংলা টেলিগ্রাফ"
-    },
-    {
-     "title": "২০২৮ শিক্ষাক্রমে বড় পরিমার্জন ও সংস্কার হবে : মাহদী আমিন - dbcnews.tv",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81ZjRNa1czUVdzQ3dNcXVvd3FTWXBtRG5iQ1piTW1TdFZXOXF4bmlzMmprQS1YbHR5bHgwZWNWcVhpdHZodUNoYThn?oc=5",
-     "date": "2026-11-29T08:00:00+00:00",
-     "source": "dbcnews.tv"
-    },
-    {
-     "title": "২০২৮ সালে পূর্ণাঙ্গ নতুন শিক্ষাক্রম চালুর লক্ষ্য সরকারের : মাহদী আমিন - dhakapost.com",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FTTdOSHFhVG1fNXBfSXJIN2lKeWNETl9GVHJzTWhuWkVyMUVhb3FhMVEwUEZhMnVhWjRaWEotQ2huNXh0cVZBdTh4ejZ0UkpSQ0Zn?oc=5",
-     "date": "2026-11-29T08:00:00+00:00",
-     "source": "dhakapost.com"
-    },
-    {
-     "title": "Rajshahi Board holds views-exchange on HSC supplementary exams ​ - dailycountrytodaybd.com",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGJDTnQwcVZ3c05PRDVrZGVPSVFrcmJwcm82TmtZcXZUd3A1Y0N0OG1pSWZ2Um1NZ0xpT3NVbVFmdi1TRThTOEhzLV9MRTB2Umw1X2czRER0SXY0WG41Wlhxd0o2SjF0Q0pnSUpBeWdGSkQ1Q3FBdmluOGVva3d4STZtSW9oM0NVT1QxbDA0VmNBYVFBdVVZZnhpRmR4aVBhdTVBTjl2d0hZaEQ0cmlR?oc=5",
-     "date": "2026-11-26T08:00:00+00:00",
-     "source": "dailycountrytodaybd.com"
-    },
-    {
-     "title": "মেডিক্যাল-ডেন্টালে ভর্তি বিজ্ঞপ্তি প্রকাশ, আজ থেকেই আবেদন শুরু - শিক্ষক বাতায়ন",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMGotejE3VlZtX0lVdEd5LWN0NFdWNkhMOTVCaWtyYTh4VXB2cElUTVpGM0xFZDc2N20zWVBsVGtCeklqU1VJbEtLRjZqWVBhWlplcUxKUzNYUW8?oc=5",
-     "date": "2026-11-25T08:00:00+00:00",
-     "source": "শিক্ষক বাতায়ন"
-    },
-    {
-     "title": "HSC Board Challenge Result 2026: রেজাল্ট দেখুন এক ক্লিকে - Binodon69",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Kckhza1FxQi14UHBheWZfYzU3aVNZc0Ytcy1rNEUwV1ljVmwzYktmQVREeWxybnVUc2NwdFhObXg4Y0VBWGdkRkZQc25yT2cwN1dtdXNRN0JKX29lS3p1eUpB?oc=5",
-     "date": "2026-11-23T08:00:00+00:00",
-     "source": "Binodon69"
-    },
-    {
-     "title": "এইচএসসি খাতা পুনর্নিরীক্ষণের ফল প্রকাশ আজ - www.pnsnews24.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcU9XRFpvSFdJMzJHMDZiUlBYX0dCSjhGR1N6S1FjR0pJVWdPR3hPVW1JM1JWb2dyTkJYVHV2NDJkU2ZHM1p0VEhrTklRTm5ybUhxamRTOU9RR0U?oc=5",
-     "date": "2026-11-22T08:00:00+00:00",
-     "source": "www.pnsnews24.com"
-    },
-    {
-     "title": "Punctuation & Capitalization SSC 2027 & 2028 | 9 -10 English 2nd Paper | Board Questions Analysis - YouTube",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVa2VxZkVoLXRmaHIyLWtyaDNSTmxWOG1tdGtFSlo4d1NLZjFPazBjLXd5cEUxbkxEOGQ1NmFCR0hyVXlVc2xBN0xrWS0yZERzcTM4cnYtYmloUXU5?oc=5",
-     "date": "2026-11-19T08:00:00+00:00",
-     "source": "YouTube"
     }
    ]
   },
@@ -239,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
