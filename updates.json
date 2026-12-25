@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:13:25.998439+00:00",
+ "generated_at": "2026-12-25T00:07:18.104470+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -151,12 +151,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "২০২৮ সালের মধ্যে চট্টগ্রাম-কক্সবাজার মহাসড়ক ছয় লেন হবে: মীর শাহে আলম - dhakapost.com",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBubEZ5MVFSeDdpX2JKNXVlWWlWOFJFOG54ZjJOa2VITDNNWlo4d1YtbzRXTUJDQVBmUDBfNWdFWXR2ZGJ1bHRzUzlmQmZnNm53ZUtR?oc=5",
-     "date": "2026-12-24T12:42:07+00:00",
-     "source": "dhakapost.com"
-    },
-    {
      "title": "হাতে নতুন বই, মুখে হাসি - প্রথম আলো",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZi1HbHY4cVNIYkdsOXBSSk5ERFRmT2M4MVBDS1h6U0tXQ2ppMWQ1TWZmbzNhNkk2SGdzQUdYTGItU3FzU1o3Z3VIWVdMNDdVWWVvcW1NRk1DS2fSAWhBVV95cUxOS3N6Q0hiam9JSFdsNHlDZHl0Q3pESGwwaXJ0MUw5cVhndmd1SkpMTGsyOUt5bERXRS1TbUthdUtGcXdrOC11YUJTSFF4ZmZjNVNZUV9ZQTczelJPZmdQdktDcEI2RUxWNQ?oc=5",
      "date": "2026-12-24T08:37:43+00:00",
@@ -221,6 +215,12 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdTQ0QzdNSWdIVDhaZURNaUM0SFU2VU55dFk5WWNzTXBkaEtnZENKeDBOcVhhWmM5MGNZS3ltNDY2RlRhZWdZaFhxdVZDWHo3Sjd5VGZxMnBkVjFKZDE3NVJyUjBYVWUzVDBBdm1ncFBBbldaUFM5TnpQWFdRV1l5dWc2RGV1QQ?oc=5",
      "date": "2026-12-23T19:59:00+00:00",
      "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি বাংলা ১ম পত্র সাজেশন ২০২৭-২৮ (১০০ নম্ভরের প্রস্তুতি PDF) - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1lTRVVxY3EzOEdxTGFuT1JNU0JQbkt6Y1B1OTJySGpkcHRvTmJTZTA1QXJ6Qm55eFZpMXh5Smlxb3FJQm84cldGR2xxNjZCSmNtUll6MU0xcEd2blBkTDhrYVFGaWZKQTZaQnN5U2wzLTRtaVdtdEZZWml2WWtfVUc4WHZicHVNV29IaWwxVnpRdw?oc=5",
+     "date": "2026-12-23T09:43:00+00:00",
+     "source": "Education Blog"
     }
    ]
   },
@@ -244,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
