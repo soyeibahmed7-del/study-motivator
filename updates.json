@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:49:01.672033+00:00",
+ "generated_at": "2026-12-25T17:13:35.671991+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
-     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
-     "match": "strong"
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/",
+     "match": "related"
     },
     {
-     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
-     "url": "https://nctb.gov.bd/",
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/#",
      "match": "related"
     },
     {
@@ -39,6 +39,11 @@
      "match": "related"
     },
     {
+     "title": "শিক্ষাক্রম",
+     "url": "https://nctb.gov.bd/pages/notices/",
+     "match": "related"
+    },
+    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -46,16 +51,6 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
-     "match": "related"
-    },
-    {
-     "title": "সকল নোটিশ দেখুন",
-     "url": "https://nctb.gov.bd/pages/notices",
-     "match": "related"
-    },
-    {
-     "title": "টেন্ডার নোটিশ",
-     "url": "https://nctb.gov.bd/pages/tenders",
      "match": "related"
     }
    ]
@@ -151,6 +146,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "ইন্ডিয়ান নেভিতে ২৭০ অফিসার নিয়োগ, আবেদন ১ জানুয়ারি থেকে শুরু - ExamBangla.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVlwdV9VUnduemZYWE5mUnpFdFM1OXB4TC13eXNPWHhQTFRmT2dsNVdoY3ZoanBfeVVhSjBFQjBwbEdiY1kwZFhLcHItXzBMakdreFNNSlF5QmdKaTlQbG16YWFOdjJ5T3g3WXpyS0ZqdE1RZVZHdXptM1NDal9MZ2JR0gGHAUFVX3lxTFBYRkx3Y3VsekxaRXVLdGtrVDd6Z0FuUWZnTHB2a1I3MWZfTDlhWnlQc0tZT096RG5lbUJNcTJNRXp0X2U4blZKN2hWc05EVFQ2UnFzV3VYSy05UmRaVkt6YVEwUUVJb0hVUkJkRmNNQlJiRThOR0FzWlJyVFlCZWRJZGtFLS1Tdw?oc=5",
+     "date": "2026-12-25T10:03:19+00:00",
+     "source": "ExamBangla.com"
+    },
+    {
      "title": "২০২৮ সালের মধ্যে চট্টগ্রাম-কক্সবাজার মহাসড়ক ছয় লেন হবে: মীর শাহে আলম - dhakapost.com",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBubEZ5MVFSeDdpX2JKNXVlWWlWOFJFOG54ZjJOa2VITDNNWlo4d1YtbzRXTUJDQVBmUDBfNWdFWXR2ZGJ1bHRzUzlmQmZnNm53ZUtR?oc=5",
      "date": "2026-12-24T12:42:07+00:00",
@@ -214,12 +215,6 @@
      "title": "এসএসসি হিসাববিজ্ঞান সাজেশন ২০২৭-২৮ (১০০ নম্বরের প্রস্তুতি PDF) - Education Blog",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVVHLUY0bW9xYTdBR3JyX3hCTi1CaE5yc3lRSjh0UGZXUzBkckZ5M2xjSDc0NDJFM2JIa1ZJX3d5THE5b3FzbWkzUU1Bb2VVZXF1bkZDUVljdEZmT3ZHM19FaTdEd1FxUExfUUxnRi1XQ2QwRFpFNzBSYXJkcF9HaGxzNk54bG9pSUE?oc=5",
      "date": "2026-12-23T20:06:00+00:00",
-     "source": "Education Blog"
-    },
-    {
-     "title": "এসএসসি ফিন্যান্স ও ব্যাংকিং সাজেশন ২০২৭-২৮ (১০০ নম্বরের প্রস্তুতি PDF) - Education Blog",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMDdMNE1LR19uMmJyZ2dFREkybTFwQ2RtaUZxaVMyeERiYVJLNGI5V18tSnkwc2hoano5YVZjWUh0dDAweWFZYm54eU16blJYMl9XVmk4Z21ad05mUF9yaVdHZFJOVnZwVWQyNk5GVkhDbWtCcEctU2RJN2RLSUlmeXRkWTlUeVVqanFCUS1EeHI?oc=5",
-     "date": "2026-12-23T20:02:00+00:00",
      "source": "Education Blog"
     }
    ]
