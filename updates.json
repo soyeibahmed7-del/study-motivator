@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T16:17:18.976025+00:00",
+ "generated_at": "2026-12-26T23:37:02.932180+00:00",
  "sources": [
   {
    "id": "nctb",
-   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — r.jina.ai দিয়ে আনা",
+   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://nctb.gov.bd/",
    "status": "ok",
@@ -14,13 +14,18 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬ সাধারণ",
+     "url": "https://nctb.gov.bd/pages/notices/২০২৬-সালের-শিক্ষাবর্ষের-উচ্চ-মাধ্যমিক-ও-সমমান-শ্রেণীর-জন্য-নির্ধারিত-পাঠ্যসূচি-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "উচ্চ মাধ্যমিক",
+     "url": "https://nctb.gov.bd/site/files/e977a7e5-be01-4c42-99ac-bc966d334ae7/-",
+     "match": "strong"
+    },
+    {
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +44,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -51,6 +51,11 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
+     "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
      "match": "related"
     }
    ]
@@ -188,6 +193,12 @@
      "source": "www.pnsnews24.com"
     },
     {
+     "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাসেও আবেদনের সুযোগ - Channel 24",
+     "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNYzAtTUNoZWFBMzFQRWlIMzdtS0pPMHF5SGFsVVRxSy1idTYzUTdINlBKUlVCYUhsd3B5bXMxS2VEOS1BdjBMLUpoQUs1b285VDZwRW9BODFFWWhmZDhhTDlFSHlHNFQ2NDExNjVrTXR4WjBYeG5MS3RCLXVtTGZGRzY5MFJXYXFWV1NkWGxhZERnbkpnd28ya3hKZzM3SWVUU0lWdXB1N2h6NENfN2FKSU1iNFJSY3Utb2FucUtHeEljX212d1o0Nm82emxMR2NYM014VV9TSy1PN25QdFBRT21EbFhMaXJZU2tJTGxreUplcTRTclR5RFJZRjRtUEdXTF93a1hiLTJsQV9odFg0NjRjdmVqa3JRZ1pNNDBEaC1lcXdfblIzTVpkQnVIRGFUYWQwTWhjeF8yOXRNdW5FQ1FEWmsyeXF1NVdFZU93U19FLUJKb0dvYWo2ZnZrb2VXUXZEZE54T0QzbE54Y0l2R01pQlpjV3oyM0FGV1ZiQmpaN1JXWklXYW9fQkM4UWVsODJiU2Fram9vUDJ6OFE5TFRfcFlHVmRaU2pGcVhjZTdPZ1BzUlZNRlpSZHJSRGVTUldTR3RQMndrQTlJYXZGR3pMZkNmbEhhM1IxM1hnU3VySFJMUzh0QXBCMmdsdEdJOUtFLW5ZdXJKSzRBcm5sQ1pzek4wVEJ3Q0diSGw1REdObWVSWkU0QkZXbFljeWdiV3VraUtOV3VhazhaOWYyZlZJOVlBbXFHYVBSbllEaTA5LWRRU0VEYUVGZnVoQWtlaHRNVEIwanBlaFJFblZ4TkU1VzZIdURVOEtYUjI2eFYxWHc?oc=5",
+     "date": "2026-12-09T08:00:00+00:00",
+     "source": "Channel 24"
+    },
+    {
      "title": "সোহরাওয়ার্দী কলেজ শিক্ষার্থীকে হেনস্তা, দুই বাস আটক - agrajatrapratidin.com",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbE5mU3AyUzRvRmdrQ3JUcE5tZWFWTU00bzRMdGFJekVGVjR4cmIwOUtGbDdvS3B6VUJFMDJJSGJkcW1kZjlQTWZTZm96UC1yb0RZSVlucURpc091ckNKTHlpV3M?oc=5",
      "date": "2026-12-06T08:00:00+00:00",
@@ -210,12 +221,6 @@
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FTTdOSHFhVG1fNXBfSXJIN2lKeWNETl9GVHJzTWhuWkVyMUVhb3FhMVEwUEZhMnVhWjRaWEotQ2huNXh0cVZBdTh4ejZ0UkpSQ0Zn?oc=5",
      "date": "2026-11-29T08:00:00+00:00",
      "source": "dhakapost.com"
-    },
-    {
-     "title": "Rajshahi Board holds views-exchange on HSC supplementary exams ​ - dailycountrytodaybd.com",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGJDTnQwcVZ3c05PRDVrZGVPSVFrcmJwcm82TmtZcXZUd3A1Y0N0OG1pSWZ2Um1NZ0xpT3NVbVFmdi1TRThTOEhzLV9MRTB2Umw1X2czRER0SXY0WG41Wlhxd0o2SjF0Q0pnSUpBeWdGSkQ1Q3FBdmluOGVva3d4STZtSW9oM0NVT1QxbDA0VmNBYVFBdVVZZnhpRmR4aVBhdTVBTjl2d0hZaEQ0cmlR?oc=5",
-     "date": "2026-11-26T08:00:00+00:00",
-     "source": "dailycountrytodaybd.com"
     }
    ]
   },
