@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T23:53:45.272849+00:00",
+ "generated_at": "2026-12-26T05:42:31.375841+00:00",
  "sources": [
   {
    "id": "nctb",
-   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — r.jina.ai দিয়ে আনা",
+   "name": "NCTB (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://nctb.gov.bd/",
    "status": "ok",
@@ -14,13 +14,18 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬ সাধারণ",
+     "url": "https://nctb.gov.bd/pages/notices/২০২৬-সালের-শিক্ষাবর্ষের-উচ্চ-মাধ্যমিক-ও-সমমান-শ্রেণীর-জন্য-নির্ধারিত-পাঠ্যসূচি-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "উচ্চ মাধ্যমিক",
+     "url": "https://nctb.gov.bd/site/files/e977a7e5-be01-4c42-99ac-bc966d334ae7/-",
+     "match": "strong"
+    },
+    {
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +44,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -51,6 +51,11 @@
     {
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
+     "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
      "match": "related"
     }
    ]
@@ -164,12 +169,6 @@
      "source": "dhakapost.com"
     },
     {
-     "title": "এমপিও শিক্ষকদের পে-স্কেল বাস্তাবায়নে যেসব ভাতা যুক্ত হচ্ছে - Dainik Shiksha",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR2ZWSEptZjE2akF0U2tfYmc0Yy1IbS1WaUxISmphNi1ManhzQVpUWFMzemtKN3FFYWItUUdtNzUzV1ZieFVVb0ttVHR2eFhid0xHYjdMQ2dfOTc5RGx2V3BlM1lMRDBIanhqbU93eWRYT2R3TFZpVkFQRm12TmRZWmdFc2UwNl9xTGhvOWdRNUVicXlPUFZ5Mm5SVS1KQTYxZHl0Y3dYa2MyYTQxRzhxckcyQVhLSXdlWG9ZX0sydEM0M0owUmg0bDJ5Vm5YZw?oc=5",
-     "date": "2026-12-24T11:19:39+00:00",
-     "source": "Dainik Shiksha"
-    },
-    {
      "title": "হাতে নতুন বই, মুখে হাসি - প্রথম আলো",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZi1HbHY4cVNIYkdsOXBSSk5ERFRmT2M4MVBDS1h6U0tXQ2ppMWQ1TWZmbzNhNkk2SGdzQUdYTGItU3FzU1o3Z3VIWVdMNDdVWWVvcW1NRk1DS2fSAWhBVV95cUxOS3N6Q0hiam9JSFdsNHlDZHl0Q3pESGwwaXJ0MUw5cVhndmd1SkpMTGsyOUt5bERXRS1TbUthdUtGcXdrOC11YUJTSFF4ZmZjNVNZUV9ZQTczelJPZmdQdktDcEI2RUxWNQ?oc=5",
      "date": "2026-12-24T08:37:43+00:00",
@@ -216,6 +215,12 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajcyQ3c4amJmV0I5VDVTSzRXTWRSeWNwTkdPM1dwMnBsNkk5dEUxdktwMGEzMllWNi1CNFE3TlVxV216M3NPM3FaWmJwWUFqYlpHREpXbGJPN0RyQU9KVkJNOXVhZXJMYkE1Wk82ZDlERjBDaXQ5SlVGNzFoRkNBYw?oc=5",
      "date": "2026-12-23T20:14:00+00:00",
      "source": "Education Blog"
+    },
+    {
+     "title": "এসএসসি জীববিজ্ঞান সাজেশন ২০২৭-২৮ (১০০ নম্ভরের প্রস্তুতি PDF) - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ibE5mV015aTFwU0V1eXZyd0FTUTExNDJsck1sRENNX1hiLTZ0VjRDdkxRTkpONzRRQS1YNzc0RUhXYmQyR3daT3B5cHpLR05ScmdscEJiS09aaDhuOWhUckw4aFktaE5qeUE?oc=5",
+     "date": "2026-12-23T20:10:00+00:00",
+     "source": "Education Blog"
     }
    ]
   },
@@ -239,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
