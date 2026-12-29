@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:58:27.519171+00:00",
+ "generated_at": "2026-12-29T17:54:55.597190+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -57,10 +57,11 @@
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
+   "name": "Inter-Board (শিক্ষা বোর্ড)",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "ok",
+   "status": "error",
+   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
    "items": []
   },
   {
@@ -146,6 +147,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "কারিগরির এইচএসসি ও ডিপ্লোমা ইন কমার্সের বর্ষপঞ্জি প্রকাশ - শিক্ষা সংবাদ",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Tm02aHppczhUZTJudkZRcFhuX3pXNl96UGpJcVNvbDYzMElGT2ItUW92dVZ0X2xzLVVjTXVZY0MyanNNNlNqWWk4ZTBhY0JKQi1tNldB?oc=5",
+     "date": "2026-12-29T14:51:27+00:00",
+     "source": "শিক্ষা সংবাদ"
+    },
+    {
      "title": "ইন্ডিয়ান নেভিতে ২৭০ অফিসার নিয়োগ, আবেদন ১ জানুয়ারি থেকে শুরু - ExamBangla.com",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVlwdV9VUnduemZYWE5mUnpFdFM1OXB4TC13eXNPWHhQTFRmT2dsNVdoY3ZoanBfeVVhSjBFQjBwbEdiY1kwZFhLcHItXzBMakdreFNNSlF5QmdKaTlQbG16YWFOdjJ5T3g3WXpyS0ZqdE1RZVZHdXptM1NDal9MZ2JR0gGHAUFVX3lxTFBYRkx3Y3VsekxaRXVLdGtrVDd6Z0FuUWZnTHB2a1I3MWZfTDlhWnlQc0tZT096RG5lbUJNcTJNRXp0X2U4blZKN2hWc05EVFQ2UnFzV3VYSy05UmRaVkt6YVEwUUVJb0hVUkJkRmNNQlJiRThOR0FzWlJyVFlCZWRJZGtFLS1Tdw?oc=5",
      "date": "2026-12-25T10:03:19+00:00",
@@ -164,16 +171,16 @@
      "source": "প্রথম আলো"
     },
     {
+     "title": "এসএসসি সাধারণ গণিত সাজেশন ২০২৭-২৮ (১০০ নম্বরের প্রস্তুতি PDF) - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXZwbHRrb1dfVmphYUpuQl8yQUlfNmhsT3kzNDZNb05uR0owRTVOX0tFa0NzeE93UjBGN01MbGZXSUxTREhlQkE1NE9aa29ZSlROSndOTXkwNzRJUlZqTXpvcU5uQjVINVMwZEdJbzE4ZldmUUpaVVlWeGliNjBwamJrNmQxREdaRGNKdg?oc=5",
+     "date": "2026-12-23T20:46:00+00:00",
+     "source": "Education Blog"
+    },
+    {
      "title": "এসএসসি অর্থনীতি সাজেশন ২০২৭-২৮ PDF | ১০০ নম্বরের প্রস্তুতি - Education Blog",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDZLTFBvdUIyZkNLMkhFdG9CSldLYklvTk5VR0pHVi02ZWFCY2hHNmJ0bTY0OHJOS2g0bXFxRG5KNVc1UUtvUE50ckF5Sm15NU9QcndmZGZOcGc5U2lKd2RWZUNCQUdWSXlabzZMM0JfNWhGYm9fblkyUE1yNkNaRnU5WEVocklX?oc=5",
      "date": "2026-12-23T20:39:00+00:00",
      "source": "Education Blog"
-    },
-    {
-     "title": "১ ফেব্রুয়ারি থেকে এইচএসসির ফরম পূরণ শুরু - www.pnsnews24.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRk4wTGk1VTAxOTZVamIyMjVyeURSSWp4elNQYWNxMnR4S3YyYko0bUhfMGh3cFE2RDg2VzdCeEJCR2VfeUtwaWFCYzRybU1RejlBcUVtSU4zZlU?oc=5",
-     "date": "2026-12-10T08:00:00+00:00",
-     "source": "www.pnsnews24.com"
     },
     {
      "title": "চাকরি দিচ্ছে সেনাবাহিনী, এসএসসি পাসেও আবেদনের সুযোগ - Channel 24",
@@ -191,12 +198,6 @@
      "title": "সেনাবাহিনীতে সৈনিক পদে নিয়োগ - বাংলা টেলিগ্রাফ",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jeVI1dlc5b2FodEdpeWpQTDk4M0FuY3RhRlN2VGN2V1d2TEpDemh0RFpYcDlpUU1MZGx2TFI0YXJqNmMwbWNUc3diZGhCNlNzcWdfX3ZGVTZGQQ?oc=5",
      "date": "2026-12-02T08:00:00+00:00",
-     "source": "বাংলা টেলিগ্রাফ"
-    },
-    {
-     "title": "কাল শুরু হচ্ছে এইচএসসি ও সমমানের সাপ্লিমেন্টারি পরীক্ষা - বাংলা টেলিগ্রাফ",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaU295S0JJejIxNlEtUGNibjJOMDZxVHVPVVpuYWs4U0g4WUMzcmZ4Qkk5cF9FM0hVejV1NGZucEJEM2Z3aXpjSllDMHVKUTJkbVZhbGNRMUVqQQ?oc=5",
-     "date": "2026-11-30T08:00:00+00:00",
      "source": "বাংলা টেলিগ্রাফ"
     },
     {
