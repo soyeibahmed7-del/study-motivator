@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:46:37.673564+00:00",
+ "generated_at": "2026-12-29T06:58:27.519171+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -182,16 +182,16 @@
      "source": "Channel 24"
     },
     {
-     "title": "সোহরাওয়ার্দী কলেজ শিক্ষার্থীকে হেনস্তা, দুই বাস আটক - agrajatrapratidin.com",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbE5mU3AyUzRvRmdrQ3JUcE5tZWFWTU00bzRMdGFJekVGVjR4cmIwOUtGbDdvS3B6VUJFMDJJSGJkcW1kZjlQTWZTZm96UC1yb0RZSVlucURpc091ckNKTHlpV3M?oc=5",
-     "date": "2026-12-06T08:00:00+00:00",
-     "source": "agrajatrapratidin.com"
-    },
-    {
      "title": "এমবিবিএস–বিডিএসে ভর্তিতে আবেদন শেষ কাল - প্রথম আলো",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa19YNkd3al8zN2NGd2UyWUN0LTAzekFsbTVXOHNhN1I4NGx1V3NXbE1LdXVRTnZwcTR4MVFFSTFkb3VGcVJWLU9mTkFvZ2RCR2VCaURTaDZGbzZEM3A2czJJRGZIcFdX0gF2QVVfeXFMTU5BbHl0NGlrMHFTZlJfcFdHN3VMc2tUS0c4Rzh2bnppZWtVMktoSGhSckptR091TTJPVFNiSUR1Q1hVdkg3QVBFUXV1aDZsN0d3WDlYUkt5NHE0amZNZzdlVDNuZkgxNjhHSjdyT2luQ0NEbEZOZw?oc=5",
      "date": "2026-12-02T08:00:00+00:00",
      "source": "প্রথম আলো"
+    },
+    {
+     "title": "সেনাবাহিনীতে সৈনিক পদে নিয়োগ - বাংলা টেলিগ্রাফ",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jeVI1dlc5b2FodEdpeWpQTDk4M0FuY3RhRlN2VGN2V1d2TEpDemh0RFpYcDlpUU1MZGx2TFI0YXJqNmMwbWNUc3diZGhCNlNzcWdfX3ZGVTZGQQ?oc=5",
+     "date": "2026-12-02T08:00:00+00:00",
+     "source": "বাংলা টেলিগ্রাফ"
     },
     {
      "title": "কাল শুরু হচ্ছে এইচএসসি ও সমমানের সাপ্লিমেন্টারি পরীক্ষা - বাংলা টেলিগ্রাফ",
@@ -239,7 +239,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-28",
+  "generated_date": "2026-12-29",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
