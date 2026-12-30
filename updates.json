@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:45:05.516969+00:00",
+ "generated_at": "2026-12-30T21:16:38.213510+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -14,13 +14,13 @@
      "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/",
-     "match": "related"
+     "title": "২০২৬-২৭ শিক্ষাবর্ষের উচ্চ মাধ্যমিক ও সমমান শ্রেণির জন্য নির্ধারিত পাঠ্যসূচি ০১-১০-২০২৬**সাধারণ**",
+     "url": "https://nctb.gov.bd/pages/notices/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-2yvrhr-6abf70ae2e520f8fc8858d74",
+     "match": "strong"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/#",
+     "title": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি)",
+     "url": "https://nctb.gov.bd/",
      "match": "related"
     },
     {
@@ -39,11 +39,6 @@
      "match": "related"
     },
     {
-     "title": "শিক্ষাক্রম",
-     "url": "https://nctb.gov.bd/pages/notices/",
-     "match": "related"
-    },
-    {
      "title": "প্রাথমিক শিক্ষাক্রম মূল্যায়ন",
      "url": "https://nctb.gov.bd/pages/files/6922dbd3933eb65569e0cd02",
      "match": "related"
@@ -52,15 +47,26 @@
      "title": "আর্কাইভ নোটিশ",
      "url": "https://nctb.gov.bd/pages/notices?archived=true",
      "match": "related"
+    },
+    {
+     "title": "সকল নোটিশ দেখুন",
+     "url": "https://nctb.gov.bd/pages/notices",
+     "match": "related"
+    },
+    {
+     "title": "টেন্ডার নোটিশ",
+     "url": "https://nctb.gov.bd/pages/tenders",
+     "match": "related"
     }
    ]
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
+   "name": "Inter-Board (শিক্ষা বোর্ড)",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "ok",
+   "status": "error",
+   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
    "items": []
   },
   {
@@ -77,7 +83,8 @@
    "kind": "official",
    "url": "https://moedu.gov.bd/",
    "status": "ok",
-   "items": []
+   "items": [],
+   "note": "কিছু পেজ খোলা যায়নি"
   },
   {
    "id": "dshe",
@@ -146,16 +153,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "ফল প্রকাশ ও নতুন বই বিতরণ আজ - Amader Shomoy",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kV3BjbGV4TmxhbWVuUUg2TFBON3BRN0xpTUtRcWNXREdxd1NPbHY3QkdQdkdFa2RSdmQ0LVNpLTF0TXZSazRkeUNkaDRuNlFXVDBKNEhBbzdZcWRseERPYklZaFhYUQ?oc=5",
+     "date": "2026-12-30T15:38:00+00:00",
+     "source": "Amader Shomoy"
+    },
+    {
+     "title": "এইচএসসি ও আলিম সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের তারিখ ও পদ্ধতি জানানো হলো - বিজনেস জার্নাল",
+     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxObWNtVVJibVdBM0ZYalltUGViczNoNEdKSXBFSzQ2SmMxVXdMVG10dXMzNjI1a3FlWmVndGE0aEN5dHBBcndmUmw5VWVQYmMwZ2xMYjNWT0p0UDhHc0xWMF9ZTm9IdzNYdVd0VmpRVGFFOFV5Tkt3TjNucTFrbTBrTlhnbHpSTm1pc3BaakhIQmd1b3dlMDZJc2xUbjg3VldGbU12LThONnotdXI3bVNidVFnNURIMkpQUGNEOVpHSldMODVpMDZQRDN6U1hKdlNmRHFWaUZWR3JISjBBTzJ4LVBNSkhYdkpCTnRidWhqWWJNRDRpNUpFcDdVZmZKdFJoLW93b1ptUWtibXkwV1NjeXdZbTRZTmFCWUt2UHRFWVhyX01qWHFrb1E3QlFpNFBmRThkekVCV2hmSEIzb1B6b2pZaW8zdw?oc=5",
+     "date": "2026-12-30T14:18:53+00:00",
+     "source": "বিজনেস জার্নাল"
+    },
+    {
      "title": "বৃহস্পতিবার দুপুরে এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ - NewsNow24",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ha1VZVWtsSTJfb3dyd2hSN0JMR2lRNi1CNHhIbnhqZ3NwMWw0X2xqZkVCeS03TDNVcjlnUGhsTDliTmVYcTJPTFEyOXZlNW9oLVQxMw?oc=5",
      "date": "2026-12-30T11:52:00+00:00",
      "source": "NewsNow24"
-    },
-    {
-     "title": "ঢাকা মেডিকেলে এমবিবিএস ভর্তি: জেনে নিন সূচি ও কাগজপত্র - Jagonews24",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZZGtxRTFHOHBCUmZtNHczRG5LNjlwWkhrQzZXNlBEQWkzXzdJNmNkWS1QdnZEczlwZFhCeVpPc0hLWTdEVjh6cFlnZXdzNEtkZTA0WXdWMlg0U0NZSmc?oc=5",
-     "date": "2026-12-30T10:59:40+00:00",
-     "source": "Jagonews24"
     },
     {
      "title": "২০২৮ সালে বদলাচ্ছে শিক্ষাক্রম, গুরুত্ব পাবে এআই-রোবোটিকস - Jagonews24",
@@ -176,22 +189,28 @@
      "source": "শিক্ষা সংবাদ"
     },
     {
-     "title": "১৫৯ জনকে নিয়োগ দেবে দুদক, এইচএসসি পাসেও আবেদন - Jagonews24",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xdzRJU1oyZWkwVFl5WUJvLUgyZ1liTHZwUFNoNC1vSHNCaC1wUHI3VHlCVV9uTmtwVnByT2k3U1FEUWVVdXk4bDhrWjJ6S2w2bHVfS2hCaTBvcXNpcnc?oc=5",
-     "date": "2026-12-29T12:07:59+00:00",
-     "source": "Jagonews24"
-    },
-    {
      "title": "৫২তম বিশেষ বিসিএসের বিজ্ঞপ্তি প্রকাশ, আবেদন শুরু ১০ জানুয়ারি - Jagonews24",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHUTRmWE1yQ2kzc0pzN3FlWlVvTE5fQkpGVE9qd2dRQ3B0bGJZNHZtRVZCMDNuYUtZX1dLalBHZER0NWptVnhKc2lZTVd4dmRLQkd0ZF9sNVBwaldVZ3c?oc=5",
      "date": "2026-12-29T08:34:02+00:00",
      "source": "Jagonews24"
     },
     {
-     "title": "ইন্ডিয়ান নেভিতে ২৭০ অফিসার নিয়োগ, আবেদন ১ জানুয়ারি থেকে শুরু - ExamBangla.com",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVlwdV9VUnduemZYWE5mUnpFdFM1OXB4TC13eXNPWHhQTFRmT2dsNVdoY3ZoanBfeVVhSjBFQjBwbEdiY1kwZFhLcHItXzBMakdreFNNSlF5QmdKaTlQbG16YWFOdjJ5T3g3WXpyS0ZqdE1RZVZHdXptM1NDal9MZ2JR0gGHAUFVX3lxTFBYRkx3Y3VsekxaRXVLdGtrVDd6Z0FuUWZnTHB2a1I3MWZfTDlhWnlQc0tZT096RG5lbUJNcTJNRXp0X2U4blZKN2hWc05EVFQ2UnFzV3VYSy05UmRaVkt6YVEwUUVJb0hVUkJkRmNNQlJiRThOR0FzWlJyVFlCZWRJZGtFLS1Tdw?oc=5",
-     "date": "2026-12-25T10:03:19+00:00",
-     "source": "ExamBangla.com"
+     "title": "প্রাইভেটে এইচএসসি দিতে চাইলে মানতে হবে যেসব শর্ত - NewsNow24",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmeG9Ld19mY3AtdW8xU0dIZGVOS1lURm5vOTBLaFcyZE0ycndZclRzbWdqNmRyZi1CUWkxZUUwZWl5R24yUzRwUGhVbjRMWmtrb3JUeA?oc=5",
+     "date": "2026-12-29T08:12:00+00:00",
+     "source": "NewsNow24"
+    },
+    {
+     "title": "ইউনিস্যাব রাজশাহী বিভাগের নতুন নেতৃত্বে আতিকুর ও রিয়া - Dhaka Mail",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iWHUteDdWY2FZOFlVQU05MTRkbFhPcW9wMmx2eEpNaHMtSGowYTJyX2JCdUlRa0lnZ3Z2TUh5T0ZaZWdiaGM1TDNza1FNc1k?oc=5",
+     "date": "2026-12-29T03:56:52+00:00",
+     "source": "Dhaka Mail"
+    },
+    {
+     "title": "এআই দিয়ে গবেষণাপত্র তৈরিতে মৌলিকত্ব থাকে না: শিক্ষামন্ত্রী - Jagonews24",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBMnJNTTM3U0l3SjhxYzQtbVQ2RWNtY1kyTlktQXpqX3d1eFNvb0diQ3Ftc3lHSmFmUFZWbUxvN0w5TkE5MHU3Si00TFFvYmV1aWdYRkJ0eUo1ekxNVGc?oc=5",
+     "date": "2026-12-28T14:58:07+00:00",
+     "source": "Jagonews24"
     },
     {
      "title": "২০২৮ সালের মধ্যে চট্টগ্রাম-কক্সবাজার মহাসড়ক ছয় লেন হবে: মীর শাহে আলম - dhakapost.com",
@@ -204,18 +223,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZi1HbHY4cVNIYkdsOXBSSk5ERFRmT2M4MVBDS1h6U0tXQ2ppMWQ1TWZmbzNhNkk2SGdzQUdYTGItU3FzU1o3Z3VIWVdMNDdVWWVvcW1NRk1DS2fSAWhBVV95cUxOS3N6Q0hiam9JSFdsNHlDZHl0Q3pESGwwaXJ0MUw5cVhndmd1SkpMTGsyOUt5bERXRS1TbUthdUtGcXdrOC11YUJTSFF4ZmZjNVNZUV9ZQTczelJPZmdQdktDcEI2RUxWNQ?oc=5",
      "date": "2026-12-24T08:37:43+00:00",
      "source": "প্রথম আলো"
-    },
-    {
-     "title": "এসএসসি অর্থনীতি সাজেশন ২০২৭-২৮ PDF | ১০০ নম্বরের প্রস্তুতি - Education Blog",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDZLTFBvdUIyZkNLMkhFdG9CSldLYklvTk5VR0pHVi02ZWFCY2hHNmJ0bTY0OHJOS2g0bXFxRG5KNVc1UUtvUE50ckF5Sm15NU9QcndmZGZOcGc5U2lKd2RWZUNCQUdWSXlabzZMM0JfNWhGYm9fblkyUE1yNkNaRnU5WEVocklX?oc=5",
-     "date": "2026-12-23T20:39:00+00:00",
-     "source": "Education Blog"
-    },
-    {
-     "title": "জাল সনদধারী মাদরাসা-কারিগরির ৩৬৪ শিক্ষক-কর্মচারীর এমপিও বন্ধ - Jagonews24",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfT2dTbFF5LTk4cDZmZjY0OThkOHVRajA3b2NzWVJEQzd3ZmN2ZjQzN2J1MWpBNEtibmJ1NmlVX1M3Y3pEODhDaWhOcnRGRUcxYWdhbnR2Ql9aZWZnV2c?oc=5",
-     "date": "2026-12-23T15:49:00+00:00",
-     "source": "Jagonews24"
     }
    ]
   },
