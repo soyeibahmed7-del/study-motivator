@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:16:38.213510+00:00",
+ "generated_at": "2026-12-31T06:04:16.987319+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -62,11 +62,10 @@
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড)",
+   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "error",
-   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
+   "status": "ok",
    "items": []
   },
   {
@@ -83,8 +82,7 @@
    "kind": "official",
    "url": "https://moedu.gov.bd/",
    "status": "ok",
-   "items": [],
-   "note": "কিছু পেজ খোলা যায়নি"
+   "items": []
   },
   {
    "id": "dshe",
@@ -153,6 +151,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "আজ প্রকাশ হচ্ছে এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল, জানবেন যেভাবে - Bd24live",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IZ0FsazFtZFJHcWVZT2ZMNGtmbFVpYVZqNVU0SjVWMC1uQllCbGlheGJxaW1lblRySHI2aER2aG5LNHp5cDE0ODR5VFF2WU0?oc=5",
+     "date": "2026-12-31T02:44:38+00:00",
+     "source": "Bd24live"
+    },
+    {
      "title": "ফল প্রকাশ ও নতুন বই বিতরণ আজ - Amader Shomoy",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kV3BjbGV4TmxhbWVuUUg2TFBON3BRN0xpTUtRcWNXREdxd1NPbHY3QkdQdkdFa2RSdmQ0LVNpLTF0TXZSazRkeUNkaDRuNlFXVDBKNEhBbzdZcWRseERPYklZaFhYUQ?oc=5",
      "date": "2026-12-30T15:38:00+00:00",
@@ -171,28 +175,10 @@
      "source": "NewsNow24"
     },
     {
-     "title": "২০২৮ সালে বদলাচ্ছে শিক্ষাক্রম, গুরুত্ব পাবে এআই-রোবোটিকস - Jagonews24",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12SkpwMUIyRWhlaTlkN1llVVQyWHVzT09hU09Mb2trRzNVSkRkQmp4eDd2VTBuWTRZa2ozRHJQcUZLT004OFVpLVluenJfNHp3a3FidzhVU0pBdFpVX0E?oc=5",
-     "date": "2026-12-30T10:25:00+00:00",
-     "source": "Jagonews24"
-    },
-    {
      "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল বৃহস্পতিবার, যেভাবে জানবেন ফল - Binodon69",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WaUFzM3NxZFdnRkNaanFuaEtxOFBBN3ZWV1VqZUhUa1hGWEdYZmZzM2xwMHo1Vy1IZUd5Qzd0X0lxMDVIMy1LRjMyMHl0TGV1Z1h0U1FScG1mSGdsLThhUUhn?oc=5",
      "date": "2026-12-30T06:10:26+00:00",
      "source": "Binodon69"
-    },
-    {
-     "title": "কারিগরির এইচএসসি ও ডিপ্লোমা ইন কমার্সের বর্ষপঞ্জি প্রকাশ - শিক্ষা সংবাদ",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Tm02aHppczhUZTJudkZRcFhuX3pXNl96UGpJcVNvbDYzMElGT2ItUW92dVZ0X2xzLVVjTXVZY0MyanNNNlNqWWk4ZTBhY0JKQi1tNldB?oc=5",
-     "date": "2026-12-29T14:51:21+00:00",
-     "source": "শিক্ষা সংবাদ"
-    },
-    {
-     "title": "৫২তম বিশেষ বিসিএসের বিজ্ঞপ্তি প্রকাশ, আবেদন শুরু ১০ জানুয়ারি - Jagonews24",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHUTRmWE1yQ2kzc0pzN3FlWlVvTE5fQkpGVE9qd2dRQ3B0bGJZNHZtRVZCMDNuYUtZX1dLalBHZER0NWptVnhKc2lZTVd4dmRLQkd0ZF9sNVBwaldVZ3c?oc=5",
-     "date": "2026-12-29T08:34:02+00:00",
-     "source": "Jagonews24"
     },
     {
      "title": "প্রাইভেটে এইচএসসি দিতে চাইলে মানতে হবে যেসব শর্ত - NewsNow24",
@@ -219,10 +205,22 @@
      "source": "dhakapost.com"
     },
     {
-     "title": "হাতে নতুন বই, মুখে হাসি - প্রথম আলো",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZi1HbHY4cVNIYkdsOXBSSk5ERFRmT2M4MVBDS1h6U0tXQ2ppMWQ1TWZmbzNhNkk2SGdzQUdYTGItU3FzU1o3Z3VIWVdMNDdVWWVvcW1NRk1DS2fSAWhBVV95cUxOS3N6Q0hiam9JSFdsNHlDZHl0Q3pESGwwaXJ0MUw5cVhndmd1SkpMTGsyOUt5bERXRS1TbUthdUtGcXdrOC11YUJTSFF4ZmZjNVNZUV9ZQTczelJPZmdQdktDcEI2RUxWNQ?oc=5",
-     "date": "2026-12-24T08:37:43+00:00",
-     "source": "প্রথম আলো"
+     "title": "এসএসসি অর্থনীতি সাজেশন ২০২৭-২৮ PDF | ১০০ নম্বরের প্রস্তুতি - Education Blog",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDZLTFBvdUIyZkNLMkhFdG9CSldLYklvTk5VR0pHVi02ZWFCY2hHNmJ0bTY0OHJOS2g0bXFxRG5KNVc1UUtvUE50ckF5Sm15NU9QcndmZGZOcGc5U2lKd2RWZUNCQUdWSXlabzZMM0JfNWhGYm9fblkyUE1yNkNaRnU5WEVocklX?oc=5",
+     "date": "2026-12-23T20:39:00+00:00",
+     "source": "Education Blog"
+    },
+    {
+     "title": "২০২৭ সালের এইচএসসি পরীক্ষার ফরম পূরণ শুরুর তারিখ ঘোষণা - www.news24bd.tv",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TZWNpbVRrbmF2dnYwMHRndEN4bHg2QnZ0dzBKS3JObF9DQTJEMnJLRENTZ3hyc085bzV1OUdyeWRaclFaUkxzRHYzR25WMmM?oc=5",
+     "date": "2026-12-10T08:00:00+00:00",
+     "source": "www.news24bd.tv"
+    },
+    {
+     "title": "২০২৭ সালের এইচএসসি পরীক্ষার ফরম পূরণ শুরু ১ ফেব্রুয়ারি - NewsNow24",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vQ0pjU3o0QkRENk5xdExEbkpaQXQ3VUMzNmsxcTdadmJPS3JpeThCa3o1Rnh3QXNtdlZzZ256SGRROU5tYlJlU0xwbk51NmlzdUx0Sg?oc=5",
+     "date": "2026-12-10T08:00:00+00:00",
+     "source": "NewsNow24"
     }
    ]
   },
@@ -246,7 +244,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
