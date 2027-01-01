@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:51:31.935235+00:00",
+ "generated_at": "2027-01-01T01:21:46.998619+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -78,7 +78,8 @@
    "kind": "official",
    "url": "https://moedu.gov.bd/",
    "status": "ok",
-   "items": []
+   "items": [],
+   "note": "কিছু পেজ খোলা যায়নি"
   },
   {
    "id": "dshe",
@@ -147,15 +148,9 @@
    "status": "ok",
    "items": [
     {
-     "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ, পাসের হার ৬৫.৪৭ শতাংশ - বিজনেস জার্নাল",
-     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPblFQVENHc2c2ZUVJMzFvc0NfWTNmNHdsREx2MUtOYjZtMFlGdG1qV2tkN1BITFpwRDhCaUE3alFtNERPZ3hnc3U4M0dIal94eG9FXzlRVXo3ZklGMWFXUlJPU0tnZWpFUW5NTU9iRjJ4cllWUHVFVVNLdnhGa0dLRWlDUDBQT3k2OG5yeGRsbWNYd1lsNTR0S19WOGttb3NnNXg2bFgtbFlycE55ZHRnWmpWdUxhcHc0ZVJndGFhcHNEeTgwNUZOdU9sYXJpTU9ydUFUWXJBek5tbXhKMDluUjFLdDcyTTJhbHlXa3UyWDFCVDNhZjlGM1pjQy12U0duRE93V2VzS2pwelZ2T1dxSHRHTTZPWGw4SDNTdEdHX0lZYVRGa1l5WVhvLVAwZnhxaDYzY1hkWnRySlBmeXZYWGJjbTUxQQ?oc=5",
-     "date": "2026-12-31T08:57:05+00:00",
-     "source": "বিজনেস জার্নাল"
-    },
-    {
      "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষায় পাসের হার ৬৫.৪৭ শতাংশ, জিপিএ-৫ পেয়েছে ২৩ জন - www.pnsnews24.com",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UZk85dS0yeE04bDdmSGZSZ1o3ZjNHb2JmOEM4R0Q1S096aHFGS2phX3lmSGRTQlNuVzBrSGRQVmpJTERoQVlmRUpkaHhmaXl4eGVzTkk4U181R2s?oc=5",
-     "date": "2026-12-31T08:57:00+00:00",
+     "date": "2026-12-31T09:04:15+00:00",
      "source": "www.pnsnews24.com"
     },
     {
@@ -163,18 +158,6 @@
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vbXNqVzltRXRoMGVsR3hqQ0E3ZEw1TFFoTDd4YXg3dkd2Wng5aXhpYWZLNXY4dUZMUTRLejg0ZEZOQmJMZVpPempNNmZfWlk?oc=5",
      "date": "2026-12-31T08:45:19+00:00",
      "source": "Bd24live"
-    },
-    {
-     "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল আজ বেলা ২টায় প্রকাশ - বিজনেস জার্নাল",
-     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPQWoxalotTGF1VEF4OWlLVlZfalBidXV1SkVKR0JqUmR3M1FhMG82RDZ5eFBTbVdnamNXX2wtdWpRamU1cWJKY2czd3JIRE1UcXlMTUVNQXpIemF2UE1ILXpuaXZaR1dxZG5DMV9waURzVzJhOHJYNjExanJxUkFzQXZINFZNeHplZ1VOajgyOEFtb1J2Wi1zMFVSMUVQNGlRdDQyeS1JeVpYYUcwWTFNUkFRV3U2YTRKTmJvX3NvQ3VBejdGZm9hLXFmSThVaFRGNEFWREg4Vkd2M0dQbnFnckZPS2dnNHROeXpwd0JxSDdmNEVYY2lDXzRNQk5GWG5OUEV4RHR5bE1yT1BKQnMyTG1tVU9PVTM5cGZEQmtVa0ZkNFZ5QXFibUd6clp5ZmVoZ0xEZEo0YUc1bm5DOU1neFE0ZFE4Zw?oc=5",
-     "date": "2026-12-31T07:54:31+00:00",
-     "source": "বিজনেস জার্নাল"
-    },
-    {
-     "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশের সময় আবারও পরিবর্তন - বিজনেস জার্নাল",
-     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbWN3U3otb3pISjFXQlFGMl9PcVIzemc3TnU0UGpQRmZ0eXJ4V01oTVpsdVVORnk4dkZzdlZsYWd4R1JUQmdIa25VSTFqT05vTzY1TDhkbnlXZ2d0ejFNVmdIalRiUzNKN0ZyLU8xdXdIT0RKcmt5bkl2RnI0aWlKWXQxQXRpeHNiV0U2Ny1hSmQ1c1gzOW1SVDJGbUVsSVVqaDU1YmlZR1NnX18tS1NHWFcyWEQ5TGtGZFM5MkNNR2U5UDZHT1VmMjdwRVJhMUxzUVN1dzdTWjA0Q0ZJUTF6RXhnLXh2Qmd5Qkt1b0ZjRExrZ2hCS2N3SlFCOW1qcUlWdjk5WnBMTXJaSEtRV1lhRHlkREJDRW94bE1lN2llYlVzQkNheTY2NXpta2VHQnVYTWNuOGJXbEdPLXZCeEJVNEQ5TnJEdw?oc=5",
-     "date": "2026-12-31T07:39:25+00:00",
-     "source": "বিজনেস জার্নাল"
     },
     {
      "title": "দুপুর সাড়ে ১২টায় এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল, জানবেন যেভাবে - www.pnsnews24.com",
@@ -213,10 +196,28 @@
      "source": "NewsNow24"
     },
     {
+     "title": "২০২৮ সালে বদলাচ্ছে শিক্ষাক্রম, গুরুত্ব পাবে এআই-রোবোটিকস - Jagonews24",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12SkpwMUIyRWhlaTlkN1llVVQyWHVzT09hU09Mb2trRzNVSkRkQmp4eDd2VTBuWTRZa2ozRHJQcUZLT004OFVpLVluenJfNHp3a3FidzhVU0pBdFpVX0E?oc=5",
+     "date": "2026-12-30T10:25:00+00:00",
+     "source": "Jagonews24"
+    },
+    {
      "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল বৃহস্পতিবার, যেভাবে জানবেন ফল - Binodon69",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WaUFzM3NxZFdnRkNaanFuaEtxOFBBN3ZWV1VqZUhUa1hGWEdYZmZzM2xwMHo1Vy1IZUd5Qzd0X0lxMDVIMy1LRjMyMHl0TGV1Z1h0U1FScG1mSGdsLThhUUhn?oc=5",
      "date": "2026-12-30T06:10:26+00:00",
      "source": "Binodon69"
+    },
+    {
+     "title": "কারিগরির এইচএসসি ও ডিপ্লোমা ইন কমার্সের বর্ষপঞ্জি প্রকাশ - শিক্ষা সংবাদ",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Tm02aHppczhUZTJudkZRcFhuX3pXNl96UGpJcVNvbDYzMElGT2ItUW92dVZ0X2xzLVVjTXVZY0MyanNNNlNqWWk4ZTBhY0JKQi1tNldB?oc=5",
+     "date": "2026-12-29T14:51:21+00:00",
+     "source": "শিক্ষা সংবাদ"
+    },
+    {
+     "title": "প্রাইভেটে এইচএসসি দিতে চাইলে মানতে হবে যেসব শর্ত - NewsNow24",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmeG9Ld19mY3AtdW8xU0dIZGVOS1lURm5vOTBLaFcyZE0ycndZclRzbWdqNmRyZi1CUWkxZUUwZWl5R24yUzRwUGhVbjRMWmtrb3JUeA?oc=5",
+     "date": "2026-12-29T08:12:00+00:00",
+     "source": "NewsNow24"
     }
    ]
   },
@@ -240,7 +241,7 @@
   }
  ],
  "ai_news": {
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "status": "unavailable",
   "items": [],
   "message": "আজ AI briefing তৈরি করা যায়নি; মূল উৎসের খবর নিচে আছে।"
