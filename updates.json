@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:21:46.998619+00:00",
+ "generated_at": "2027-01-01T13:34:07.650284+00:00",
  "sources": [
   {
    "id": "nctb",
@@ -57,11 +57,10 @@
   },
   {
    "id": "boards",
-   "name": "Inter-Board (শিক্ষা বোর্ড)",
+   "name": "Inter-Board (শিক্ষা বোর্ড) — web.archive.org আর্কাইভ কপি, পুরনো হতে পারে",
    "kind": "official",
    "url": "https://educationboard.gov.bd/",
-   "status": "error",
-   "error": "https://educationboard.gov.bd/: URLError: <urlopen error [Errno 111] Connection refused> | https://educationboard.gov.bd/site/view/notices: URLError: <urlopen error [Errno 111] Connection refused> | jina(https://educationboard.gov.bd/): HTTPError: HTTP Error 422: Unprocessable Entity | jina(https://",
+   "status": "ok",
    "items": []
   },
   {
@@ -78,8 +77,7 @@
    "kind": "official",
    "url": "https://moedu.gov.bd/",
    "status": "ok",
-   "items": [],
-   "note": "কিছু পেজ খোলা যায়নি"
+   "items": []
   },
   {
    "id": "dshe",
@@ -196,28 +194,28 @@
      "source": "NewsNow24"
     },
     {
-     "title": "২০২৮ সালে বদলাচ্ছে শিক্ষাক্রম, গুরুত্ব পাবে এআই-রোবোটিকস - Jagonews24",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12SkpwMUIyRWhlaTlkN1llVVQyWHVzT09hU09Mb2trRzNVSkRkQmp4eDd2VTBuWTRZa2ozRHJQcUZLT004OFVpLVluenJfNHp3a3FidzhVU0pBdFpVX0E?oc=5",
-     "date": "2026-12-30T10:25:00+00:00",
-     "source": "Jagonews24"
-    },
-    {
      "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল বৃহস্পতিবার, যেভাবে জানবেন ফল - Binodon69",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WaUFzM3NxZFdnRkNaanFuaEtxOFBBN3ZWV1VqZUhUa1hGWEdYZmZzM2xwMHo1Vy1IZUd5Qzd0X0lxMDVIMy1LRjMyMHl0TGV1Z1h0U1FScG1mSGdsLThhUUhn?oc=5",
      "date": "2026-12-30T06:10:26+00:00",
      "source": "Binodon69"
     },
     {
-     "title": "কারিগরির এইচএসসি ও ডিপ্লোমা ইন কমার্সের বর্ষপঞ্জি প্রকাশ - শিক্ষা সংবাদ",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Tm02aHppczhUZTJudkZRcFhuX3pXNl96UGpJcVNvbDYzMElGT2ItUW92dVZ0X2xzLVVjTXVZY0MyanNNNlNqWWk4ZTBhY0JKQi1tNldB?oc=5",
-     "date": "2026-12-29T14:51:21+00:00",
-     "source": "শিক্ষা সংবাদ"
-    },
-    {
      "title": "প্রাইভেটে এইচএসসি দিতে চাইলে মানতে হবে যেসব শর্ত - NewsNow24",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmeG9Ld19mY3AtdW8xU0dIZGVOS1lURm5vOTBLaFcyZE0ycndZclRzbWdqNmRyZi1CUWkxZUUwZWl5R24yUzRwUGhVbjRMWmtrb3JUeA?oc=5",
      "date": "2026-12-29T08:12:00+00:00",
      "source": "NewsNow24"
+    },
+    {
+     "title": "ইউনিস্যাব রাজশাহী বিভাগের নতুন নেতৃত্বে আতিকুর ও রিয়া - Dhaka Mail",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iWHUteDdWY2FZOFlVQU05MTRkbFhPcW9wMmx2eEpNaHMtSGowYTJyX2JCdUlRa0lnZ3Z2TUh5T0ZaZWdiaGM1TDNza1FNc1k?oc=5",
+     "date": "2026-12-29T03:56:52+00:00",
+     "source": "Dhaka Mail"
+    },
+    {
+     "title": "২০২৮ সালের মধ্যে চট্টগ্রাম-কক্সবাজার মহাসড়ক ছয় লেন হবে: মীর শাহে আলম - dhakapost.com",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBubEZ5MVFSeDdpX2JKNXVlWWlWOFJFOG54ZjJOa2VITDNNWlo4d1YtbzRXTUJDQVBmUDBfNWdFWXR2ZGJ1bHRzUzlmQmZnNm53ZUtR?oc=5",
+     "date": "2026-12-24T12:42:07+00:00",
+     "source": "dhakapost.com"
     }
    ]
   },
